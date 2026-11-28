@@ -1,0 +1,12 @@
+@use '../../styles/index' as *;
+
+main {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  padding: 0px $pOm;
+  .left {
+  }
+  .right {
+  }
+}

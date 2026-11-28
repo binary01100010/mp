@@ -5,10 +5,11 @@ import { Footer } from './components/footer/footer';
 import { HmActive } from './components/hm-active/hm-active';
 import { Hm } from './services/hm/hm';
 import { MainPresentation } from './components/main-presentation/main-presentation';
+import { AboutMe } from './components/about-me/about-me';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Header, Footer, HmActive, MainPresentation],
+  imports: [RouterOutlet, Header, Footer, HmActive, MainPresentation, AboutMe],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

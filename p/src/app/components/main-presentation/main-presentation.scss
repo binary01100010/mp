@@ -340,7 +340,7 @@
         width: 70px;
         height: 5px;
         background-color: $purple;
-        border-radius: 0px 10px 10px 10px;
+        border-radius: 0px 10px 10px 0px;
       }
     }
 
@@ -350,7 +350,7 @@
       justify-content: center;
       align-items: center;
       writing-mode: vertical-rl;
-      gap: 10px;
+      gap: 5px;
       margin-right: $pOm;
       @media (max-width: 795px) {
         margin-right: $pOa;
