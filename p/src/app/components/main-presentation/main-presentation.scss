@@ -1,6 +1,5 @@
 @use '../../styles/index' as *;
 .body {
-  border: red 2px solid;
   min-height: 100%;
   width: 100%;
   .top {
@@ -120,6 +119,10 @@
         align-items: center;
         flex-direction: column;
         gap: 40px;
+        @media (max-width: 730px) {
+          gap: 30px;
+          padding-bottom: 30px;
+        }
         @media (max-width: 640px) {
           gap: 30px;
         }
@@ -310,13 +313,51 @@
     }
   }
   .bottom {
+    // position: relative bezieht sich immer auf die eigene ursprüngliche Position, nicht auf das Mutterelement
     width: 100%;
     height: 190px;
     background-color: $blue;
-    border: 2px solid red;
 
     position: relative;
     z-index: 2;
     margin-top: -40px;
+    display: flex;
+    justify-content: space-between;
+    @media (max-width: 873px) {
+      margin-top: -30px;
+    }
+    @media (max-width: 730px) {
+      margin-top: -10px;
+      height: 135px;
+    }
+
+    .bottomLeft {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      .bottomLeftLine {
+        width: 70px;
+        height: 5px;
+        background-color: $purple;
+        border-radius: 0px 10px 10px 10px;
+      }
+    }
+
+    .bottomRight {
+      color: $white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      writing-mode: vertical-rl;
+      gap: 10px;
+      margin-right: $pOm;
+      @media (max-width: 795px) {
+        margin-right: $pOa;
+      }
+      @media (max-width: 492px) {
+        display: none;
+      }
+    }
   }
 }
