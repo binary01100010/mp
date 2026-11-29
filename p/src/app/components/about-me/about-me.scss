@@ -26,10 +26,10 @@ main {
       margin-bottom: 40px;
       width: 100%;
       @media (max-width: 1083px) {
-        font-size: 55px;
-      }
-      @media (max-width: 795) {
         font-size: 45px;
+      }
+      @media (max-width: 795px) {
+        font-size: 35px;
       }
     }
     .leftText {

@@ -329,6 +329,11 @@
     @media (max-width: 730px) {
       margin-top: -10px;
     }
+    @media (max-width: 492px) {
+      align-items: center;
+      padding-bottom: 20px;
+      height: 100px;
+    }
 
     .bottomLeft {
       display: flex;
