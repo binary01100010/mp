@@ -4,7 +4,7 @@ main {
   display: flex;
   width: 100%;
   justify-content: space-between;
-  padding: 0px 0px $pOm $pOm;
+  padding: 0px 0px 30px $pOm;
   color: $white;
   @media (max-width: 830px) {
     justify-content: center;
