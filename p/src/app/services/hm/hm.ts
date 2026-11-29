@@ -14,6 +14,8 @@ export class Hm {
   // Legal Notice footer
   legalNotice = signal(false);
 
+  mSresponsiv = signal(false);
+
   constructor() {
     this.currentWidthInner();
   }
@@ -37,6 +39,13 @@ export class Hm {
       }
       if (this.widthInner > 390) {
         this.legalNotice.set(false);
+      }
+
+      if (this.widthInner < 872) {
+        this.mSresponsiv.set(true);
+      }
+      if (this.widthInner > 872) {
+        this.mSresponsiv.set(false);
       }
     }, 0.0001);
   }

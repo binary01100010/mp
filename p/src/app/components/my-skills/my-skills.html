@@ -1,18 +1,29 @@
 <main>
   <div class="left">
-    <img src="icons/html.svg" alt="" />
-    <img src="icons/css.svg" alt="" />
-    <img src="icons/javascript.svg" alt="" />
-    <img src="icons/typescript.svg" alt="" />
-    <img src="icons/angular.svg" alt="" />
-    <img src="icons/electron.svg" alt="" />
-    <img src="icons/ionic.svg" alt="" />
-    <img src="icons/supabase.svg" alt="" />
-    <img src="icons/git.svg" alt="" />
-    <img src="icons/api.svg" alt="" />
-    <img src="icons/scrum.svg" alt="" />
-    <img src="icons/materialDesign.svg" alt="" />
-    <p>Learning process keep going ...</p>
+    <div class="leftSkills">
+      <img src="icons/html.svg" alt="" />
+      <img src="icons/css.svg" alt="" />
+      <img src="icons/javascript.svg" alt="" />
+      <img src="icons/typescript.svg" alt="" />
+      <img src="icons/angular.svg" alt="" />
+      <img src="icons/electron.svg" alt="" />
+      <img src="icons/ionic.svg" alt="" />
+      <img src="icons/supabase.svg" alt="" />
+      <img src="icons/git.svg" alt="" />
+      <img src="icons/api.svg" alt="" />
+      <img src="icons/scrum.svg" alt="" />
+      <img src="icons/materialDesign.svg" alt="" />
+      <p>Learning process keep going ...</p>
+    </div>
+    @if (hm.mSresponsiv()) {
+      <div class="leftNewElements">
+        <div class="leftNewElementsTop">
+          <h3 class="rightTextTitle">Looking <span> for another skill</span>?</h3>
+          <p>Reveal enthusiasm for learning new technologies and frameworks.</p>
+        </div>
+        <button>Get in touch</button>
+      </div>
+    }
   </div>
   <div class="right">
     <div class="rightTitle">
@@ -22,10 +33,14 @@
     <div class="rightContent">
       <div class="rightText">
         <p>Show that you have used a variety of front-end technologies in your projects.</p>
-        <h3 class="rightTextTitle">Looking <span> for another skill</span>?</h3>
-        <p>Reveal enthusiasm for learning new technologies and frameworks.</p>
+        @if (!hm.mSresponsiv()) {
+          <h3 class="rightTextTitle">Looking <span> for another skill</span>?</h3>
+          <p>Reveal enthusiasm for learning new technologies and frameworks.</p>
+        }
       </div>
-      <button>Get in touch</button>
+      @if (!hm.mSresponsiv()) {
+        <button>Get in touch</button>
+      }
     </div>
   </div>
 </main>

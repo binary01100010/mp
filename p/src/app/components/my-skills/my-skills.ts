@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
+import { Hm } from '../../services/hm/hm';
 
 @Component({
   selector: 'app-my-skills',
@@ -7,4 +8,6 @@ import { TranslatePipe } from '@ngx-translate/core';
   templateUrl: './my-skills.html',
   styleUrl: './my-skills.scss',
 })
-export class MySkills {}
+export class MySkills {
+  hm = inject(Hm);
+}
