@@ -4,20 +4,45 @@ main {
   display: flex;
   width: 100%;
   justify-content: space-between;
-  padding: 0px $pOm $pOm;
+  padding: 0px 0px $pOm $pOm;
   color: $white;
+  @media (max-width: 830px) {
+    justify-content: center;
+    align-items: center;
+    padding: 0px $pOm $pOm $pOm;
+  }
+  @media (max-width: 795px) {
+    padding: 0px $pOa $pOa $pOa;
+  }
   .left {
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     h2 {
       font-size: 90px;
       font-weight: 700;
       margin-bottom: 40px;
+      width: 100%;
+      @media (max-width: 1083px) {
+        font-size: 55px;
+      }
+      @media (max-width: 795) {
+        font-size: 45px;
+      }
     }
     .leftText {
       display: flex;
       gap: 32px;
       flex-direction: column;
       padding-right: $pOm;
+      @media (max-width: 1083px) {
+        padding-right: 30px;
+      }
+      @media (max-width: 981px) {
+        padding-right: 20px;
+      }
       div {
         display: flex;
         justify-content: center;
@@ -26,6 +51,7 @@ main {
         p {
           font-size: 16px;
           font-weight: 400;
+          display: flex;
         }
         img {
           width: 48px;
@@ -37,18 +63,32 @@ main {
   .right {
     width: 100%;
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
+    @media (max-width: 830px) {
+      display: none;
+    }
     img {
-      width: 300px;
+      width: 400px;
       height: auto;
+
       border-radius: 700px;
       border: $lightGreen 4px solid;
+      @media (max-width: 1078px) {
+        width: 300px;
+      }
     }
     .imgLine {
       width: 200px;
       height: 4px;
       background-color: $lightGreen;
+      border-radius: 0px 10px 10px 0px;
+      @media (max-width: 1217px) {
+        width: 50px;
+      }
+      @media (max-width: 852px) {
+        width: 30px;
+      }
     }
   }
 }
