@@ -10,6 +10,7 @@ main {
   }
 
   .left {
+    width: 100%;
     .leftSkills {
       display: flex;
       width: 100%;
@@ -22,9 +23,17 @@ main {
       @media (max-width: 1073px) {
         padding: 0px 20px 0px $pOm;
       }
-      @media (max-width: 871px) {
-        padding: 0px 100px 0px 100px;
+      @media (max-width: 930px) {
+        padding: 0px 0px 0px 100px;
+        justify-content: center;
       }
+      @media (max-width: 871px) {
+        padding: 0px 70px 0px 100px;
+      }
+      @media (max-width: 795px) {
+        padding: 0px 25px;
+      }
+
       img {
         width: 54px;
         height: auto;
@@ -50,12 +59,18 @@ main {
         font-size: 32px;
         font-weight: 700;
         width: 100%;
-        gap: 50px;
+        gap: 20px;
         @media (max-width: 1253px) {
           font-size: 24px;
         }
         @media (max-width: 945px) {
           font-size: 20px;
+        }
+        @media (max-width: 795px) {
+          padding: 50px 25px;
+        }
+        h3 {
+          text-align: center;
         }
         span {
           color: $purple;
@@ -63,6 +78,7 @@ main {
         p {
           font-weight: 100;
           font-size: 16px;
+          text-align: center;
         }
       }
       button {
@@ -86,29 +102,48 @@ main {
     flex-direction: column;
     gap: 50px;
     padding: 0px 0px 0px 200px;
-    @media (max-width: 1132px) {
+    @media (max-width: 1332px) {
       padding: 0px 0px 0px 100px;
+    }
+    @media (max-width: 1050px) {
+      padding: 0px 0px 0px 100px;
+    }
+    @media (max-width: 500px) {
+      padding: 0px 0px 0px 25px;
     }
     .rightTitle {
       display: flex;
       align-items: center;
       justify-content: flex-end;
       gap: 40px;
+      @media (max-width: 351px) {
+        gap: 20px;
+      }
 
       h2 {
         font-size: 90px;
         font-weight: 700;
-        @media (max-width: 1258px) {
-          font-size: 70px;
+        @media (max-width: 1329px) {
+          font-size: 65px;
+        }
+        @media (max-width: 1208px) {
+          font-size: 60px;
         }
         @media (max-width: 945px) {
-          font-size: 60px;
+          font-size: 55px;
+        }
+        @media (max-width: 412px) {
+          font-size: 45px;
+          width: 100%;
         }
       }
       .rightTitleLine {
         width: 68px;
         height: 4px;
         background-color: $purple;
+        @media (max-width: 351px) {
+          width: 30px;
+        }
       }
     }
     .rightContent {
@@ -119,12 +154,13 @@ main {
       align-items: flex-end;
       padding-right: 100px;
       @media (max-width: 871px) {
-        padding-bottom: 70px;
+        padding-bottom: 40px;
       }
       .rightText {
         display: flex;
         flex-direction: column;
         gap: 24px;
+
         p {
           display: flex;
           align-items: center;
@@ -136,10 +172,10 @@ main {
           width: 100%;
           display: flex;
           justify-content: flex-start;
-          @media (max-width: 1253px) {
+          @media (max-width: 1326px) {
             font-size: 24px;
           }
-          @media (max-width: 945px) {
+          @media (max-width: 1208px) {
             font-size: 20px;
           }
           span {
