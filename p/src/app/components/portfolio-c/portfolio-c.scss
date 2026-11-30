@@ -1,0 +1,38 @@
+@use '../../styles/index' as *;
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: red 2px solid;
+  padding: 10px 100px;
+  color: $white;
+  .top {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    .title {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 30px;
+      .titleLineLeft {
+        width: 100px;
+        height: 4px;
+        background-color: $purple;
+        border-radius: 100px;
+      }
+      h2 {
+        font-size: 90px;
+        font-weight: 700;
+      }
+      .titleLineRight {
+        width: 400px;
+        height: 4px;
+        background-color: $purple;
+        border-radius: 100px;
+      }
+    }
+  }
+}
