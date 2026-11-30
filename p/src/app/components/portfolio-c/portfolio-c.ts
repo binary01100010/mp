@@ -15,6 +15,9 @@ export class PortfolioC {
       projectTechno: 'Angular|TypeScript|Supabase',
       projectMotivation: 'P_TEXT_FOUR',
       projectIMG: 'icons/pc_sportpeak.png',
+      projectGitHubLink: 'https://github.com/binary01100010',
+      projectGitHubStatus: 'GITHUB_STATUS',
+      projectTestStatus: 'LIVE_TEST_FORBIDDEN',
     },
     {
       projectName: 'Sportpeak',
@@ -22,6 +25,9 @@ export class PortfolioC {
       projectTechno: 'Ionic|Angular|TypeScript|Supabase',
       projectMotivation: 'P_TEXT_FIVE',
       projectIMG: 'icons/telefon_sportpeak.png',
+      projectGitHubLink: 'https://github.com/binary01100010',
+      projectGitHubStatus: 'GITHUB_STATUS',
+      projectTestStatus: 'LIVE_TEST_FORBIDDEN',
     },
     {
       projectName: 'Sportpeak',
@@ -29,6 +35,9 @@ export class PortfolioC {
       projectTechno: 'Electron|Angular|TypeScript|Supabase',
       projectMotivation: 'P_TEXT_SIX',
       projectIMG: 'icons/pc_sportpeak.png',
+      projectGitHubLink: 'https://github.com/binary01100010',
+      projectGitHubStatus: 'GITHUB_STATUS',
+      projectTestStatus: 'LIVE_TEST_FORBIDDEN',
     },
     {
       projectName: 'Portfolio',
@@ -36,6 +45,9 @@ export class PortfolioC {
       projectTechno: 'Angular|TypeScript|Supabase',
       projectMotivation: 'P_TEXT_SEVEN',
       projectIMG: 'icons/pc_portfolio.png',
+      projectGitHubLink: 'https://github.com/binary01100010/mp',
+      projectGitHubStatus: 'GITHUB_STATUS',
+      projectTestStatus: 'LIVE_TEST_ALLOWED',
     },
   ];
 }

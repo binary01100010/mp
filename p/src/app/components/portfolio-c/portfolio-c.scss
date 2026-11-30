@@ -43,12 +43,31 @@ main {
     width: 100%;
     .bottomLeft {
       border: blue 2px solid;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-self: center;
+      padding: 30px;
+      img {
+        width: 200px;
+        height: auto;
+      }
     }
     .bottomRight {
       border: pink 2px solid;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
       .bottomRightTitleComplete {
         display: flex;
         gap: 10px;
+      }
+      .bottomRightText {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
       }
     }
   }
