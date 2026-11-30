@@ -35,4 +35,21 @@ main {
       }
     }
   }
+
+  .bottom {
+    display: flex;
+    justify-content: space-between;
+    border: red 2px solid;
+    width: 100%;
+    .bottomLeft {
+      border: blue 2px solid;
+    }
+    .bottomRight {
+      border: pink 2px solid;
+      .bottomRightTitleComplete {
+        display: flex;
+        gap: 10px;
+      }
+    }
+  }
 }

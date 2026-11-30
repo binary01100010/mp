@@ -20,5 +20,13 @@
   "MS_SENTENCE_ONE": "Looking",
   "MS_SENTENCE_TWO": "for another skill",
   "MS_TEXT_TWO": "I am open to new technologies and frameworks and continuously expand my knowledge of software development.",
-  "P_TEXT_ONE": "Explore my projects and discover how I turn ideas into functional, modern, and user-friendly applications."
+  "P_TEXT_ONE": "Explore my projects and discover how I turn ideas into functional, modern, and user-friendly applications.",
+  "P_TEXT_TWO": "Meine Projekte befinden sich derzeit in der Entwicklung. Die Ergebnisse werden in Kürze verfügbar sein.",
+  "P_TEXT_THREE": "SportPeak is a digital platform that connects athletes, coaches, and sports clubs, making athletic performance and development visible through statistics, rankings, and performance analysis.",
+  "WEBSITE": "Website",
+  "MOBILE": "Smartphone",
+  "P_TEXT_FOUR": "The motivation behind this project was to create a central platform that combines the presentation of software projects, technical skills, and personal development. The goal was to develop a modern, responsive website with a well-structured architecture, multilingual support, intuitive navigation, and a consistent design across different devices.",
+  "P_TEXT_FIVE": "My motivation for developing a mobile version of SportPeak with Ionic was to reach more potential users and give athletes, coaches, and clubs access to the platform anytime and anywhere. At the same time, I wanted to take this opportunity to deepen my Angular knowledge and gain practical experience in cross-platform app development.",
+  "P_TEXT_SIX": "My motivation for developing a desktop version of SportPeak with Electron was to create a dedicated administration application with a strong focus on security, controlled access, and secure data management. At the same time, I wanted to deepen my Angular knowledge and gain practical experience in developing secure desktop applications.",
+  "P_TEXT_SEVEN": "My motivation was to create a digital platform where I can present my projects, share my technical knowledge, and make my development journey visible. The website also provides an opportunity to explore new technologies and put my acquired skills into practice."
 }

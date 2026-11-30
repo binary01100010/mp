@@ -20,5 +20,13 @@
   "MS_SENTENCE_ONE": "Auf der Suche",
   "MS_SENTENCE_TWO": "nach weiteren Fähigkeiten",
   "MS_TEXT_TWO": "Ich bin offen für neue Technologien und Frameworks und erweitere kontinuierlich meine Kenntnisse in der Softwareentwicklung.",
-  "P_TEXT_ONE": "Entdecke meine Projekte und erfahre, wie ich Ideen in funktionale, moderne und benutzerfreundliche Anwendungen umsetze."
+  "P_TEXT_ONE": "Entdecke meine Projekte und erfahre, wie ich Ideen in funktionale, moderne und benutzerfreundliche Anwendungen umsetze.",
+  "P_TEXT_TWO": "Meine Projekte befinden sich derzeit in der Entwicklung. Die Ergebnisse werden in Kürze verfügbar sein.",
+  "P_TEXT_THREE": "SportPeak ist eine digitale Plattform, die Sportler, Trainer und Vereine vernetzt und sportliche Leistungen sowie Entwicklungen durch Statistiken, Rankings und Leistungsanalysen sichtbar macht.",
+  "WEBSITE": "Webseite",
+  "MOBILE": "Smartphone",
+  "P_TEXT_FOUR": "Die Motivation hinter diesem Projekt war es, eine zentrale Plattform zu schaffen, die die Präsentation von Softwareprojekten, technischen Fähigkeiten und persönlicher Entwicklung miteinander verbindet. Das Ziel war die Entwicklung einer modernen, responsiven Webseite mit einer klar strukturierten Architektur, Mehrsprachigkeit, intuitiver Navigation und einem einheitlichen Design auf verschiedenen Endgeräten.",
+  "P_TEXT_FIVE": "Meine Motivation für die Entwicklung einer mobilen Version von SportPeak mit Ionic war es, mehr potenzielle Nutzer zu erreichen und Sportlern, Trainern und Vereinen jederzeit und überall den Zugang zur Plattform zu ermöglichen. Gleichzeitig wollte ich diese Gelegenheit nutzen, um meine Angular-Kenntnisse zu vertiefen und praktische Erfahrungen in der plattformübergreifenden App-Entwicklung zu sammeln.",
+  "P_TEXT_SIX": "Meine Motivation für die Entwicklung einer Desktop-Version von SportPeak mit Electron war es, eine eigenständige Administrationsanwendung mit besonderem Fokus auf Sicherheit, kontrollierte Zugriffsrechte und sichere Datenverwaltung zu schaffen. Gleichzeitig wollte ich meine Angular-Kenntnisse vertiefen und praktische Erfahrungen in der Entwicklung sicherer Desktop-Anwendungen sammeln.",
+  "P_TEXT_SEVEN": "Meine Motivation war es, eine digitale Plattform zu schaffen, auf der ich meine Projekte präsentieren, mein technisches Wissen teilen und meine Entwicklung sichtbar machen kann. Gleichzeitig bietet die Webseite die Möglichkeit, neue Technologien zu erkunden und meine erworbenen Fähigkeiten praktisch anzuwenden."
 }
