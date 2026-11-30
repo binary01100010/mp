@@ -13,29 +13,35 @@
       <img src="icons/api.svg" alt="" />
       <img src="icons/scrum.svg" alt="" />
       <img src="icons/materialDesign.svg" alt="" />
-      <p>Learning process keep going ...</p>
+      <p>{{ 'PROCESS' | translate }}</p>
     </div>
     @if (hm.mSresponsiv()) {
       <div class="leftNewElements">
         <div class="leftNewElementsTop">
-          <h3 class="rightTextTitle">Looking <span> for another skill</span>?</h3>
-          <p>Reveal enthusiasm for learning new technologies and frameworks.</p>
+          <h3 class="rightTextTitle">
+            {{ 'MS_SENTENCE_ONE' | translate }} <span> {{ 'MS_SENTENCE_TWO' | translate }}</span>?
+          </h3>
+          <p>{{ 'MS_TEXT_TWO' | translate }}</p>
         </div>
-        <button>Get in touch</button>
+        <button>
+          <p>{{ 'LETS_TALK' | translate }}</p>
+        </button>
       </div>
     }
   </div>
   <div class="right">
     <div class="rightTitle">
-      <h2>My skills</h2>
+      <h2>{{ 'MY_SKILLS' | translate }}</h2>
       <div class="rightTitleLine"></div>
     </div>
     <div class="rightContent">
       <div class="rightText">
-        <p>Show that you have used a variety of front-end technologies in your projects.</p>
+        <p>{{ 'MS_TEXT_ONE' | translate }}</p>
         @if (!hm.mSresponsiv()) {
-          <h3 class="rightTextTitle">Looking <span> for another skill</span>?</h3>
-          <p>Reveal enthusiasm for learning new technologies and frameworks.</p>
+          <h3 class="rightTextTitle">
+            {{ 'MS_SENTENCE_ONE' | translate }} <span> {{ 'MS_SENTENCE_TWO' | translate }}</span>?
+          </h3>
+          <p>{{ 'MS_TEXT_TWO' | translate }}</p>
         }
       </div>
       @if (!hm.mSresponsiv()) {
