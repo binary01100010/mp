@@ -39,8 +39,22 @@
           }
         </div>
         <div class="bottomRightBtns">
-          <button class="bottomRightBtnsTest">Live test</button>
-          <button class="bottomRightBtnsGitHub">h</button>
+          @if (elements[idx].projectTest) {
+            <button class="bottomRightBtnsTest">{{ elements[idx].projectTest | translate }}</button>
+          } @else {
+            <p>Heute nicht</p>
+          }
+          @if (elements[idx].projectStatus === 'Allowed') {
+            <button>
+              <img [src]="elements[idx].projectStatusBtnAllowed | translate" alt="" />
+            </button>
+          } @else if (elements[idx].projectStatus === 'Forbidden') {
+            <button>
+              <img [src]="elements[idx].projectStatusBtnForbidden | translate" alt="" />
+            </button>
+          } @else {
+            <p>Versuche es später noch einmal</p>
+          }
         </div>
       </div>
     </div>
