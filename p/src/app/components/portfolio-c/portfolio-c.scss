@@ -92,9 +92,12 @@ main {
     .bottomLeft {
       width: 100%;
       display: flex;
-      justify-content: center;
+      justify-content: flex-start;
       align-self: center;
       padding: 30px;
+      @media (max-width: 1080px) {
+        justify-content: center;
+      }
       img {
         width: 200px;
         height: auto;
