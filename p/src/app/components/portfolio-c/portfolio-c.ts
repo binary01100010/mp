@@ -1,6 +1,21 @@
 import { Component } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 
+type forElements = Record<string, string>;
+
+export interface elementsInfo {
+  projectName: string;
+  projectType: string;
+  projectTechno: string;
+  projectMotivation: string;
+  projectIMG: string;
+  projectGitHubLink: string;
+  projectTest: string;
+  projectStatus: string;
+  projectStatusBtnAllowed: string;
+  projectStatusBtnForbidden: string;
+}
+
 @Component({
   selector: 'app-portfolio-c',
   imports: [TranslatePipe],
@@ -8,7 +23,7 @@ import { TranslatePipe } from '@ngx-translate/core';
   styleUrl: './portfolio-c.scss',
 })
 export class PortfolioC {
-  elements = [
+  elements: elementsInfo[] = [
     {
       projectName: 'Sportpeak',
       projectType: 'WEBSITE',
