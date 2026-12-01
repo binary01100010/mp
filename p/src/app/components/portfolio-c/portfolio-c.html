@@ -45,11 +45,11 @@
             <p>Heute nicht</p>
           }
           @if (elements[idx].projectStatus === 'Allowed') {
-            <button>
+            <button class="bottomRightBtnAllowed">
               <img [src]="elements[idx].projectStatusBtnAllowed | translate" alt="" />
             </button>
           } @else if (elements[idx].projectStatus === 'Forbidden') {
-            <button>
+            <button class="bottomRightBtnForbidden">
               <img [src]="elements[idx].projectStatusBtnForbidden | translate" alt="" />
             </button>
           } @else {

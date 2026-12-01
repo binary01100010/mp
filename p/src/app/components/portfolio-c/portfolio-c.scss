@@ -5,33 +5,75 @@ main {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  border: red 2px solid;
-  padding: 10px 100px;
   color: $white;
+  gap: 20px;
+  padding-bottom: 30px;
   .top {
     display: flex;
     flex-direction: column;
+    justify-content: flex-end;
+    width: 100%;
     gap: 50px;
+    @media (max-width: 492px) {
+      justify-content: center;
+    }
+    p {
+      display: flex;
+      justify-content: flex-end;
+      padding: 0px 100px;
+      @media (max-width: 795px) {
+        padding: 0px 25px;
+      }
+    }
     .title {
       display: flex;
       justify-content: flex-end;
+
       align-items: center;
       gap: 30px;
+      width: 100%;
+      @media (max-width: 492px) {
+        justify-content: center;
+      }
+
       .titleLineLeft {
         width: 100px;
         height: 4px;
         background-color: $purple;
         border-radius: 100px;
+        @media (max-width: 950px) {
+          width: 70px;
+        }
+        @media (max-width: 750px) {
+          display: none;
+        }
       }
       h2 {
         font-size: 90px;
         font-weight: 700;
+        @media (max-width: 575px) {
+          font-size: 70px;
+        }
+        @media (max-width: 492px) {
+          width: 100%;
+          display: flex;
+          justify-content: center;
+        }
       }
       .titleLineRight {
         width: 400px;
         height: 4px;
         background-color: $purple;
         border-radius: 100px;
+        @media (max-width: 950px) {
+          width: 200px;
+        }
+        @media (max-width: 750px) {
+          width: 100px;
+        }
+        @media (max-width: 492px) {
+          display: none;
+        }
       }
     }
   }
@@ -39,10 +81,15 @@ main {
   .bottom {
     display: flex;
     justify-content: space-between;
-    border: red 2px solid;
+    padding: 60px 100px;
     width: 100%;
+    @media (max-width: 1080px) {
+      flex-direction: column;
+    }
+    @media (max-width: 795px) {
+      padding: 0px 25px;
+    }
     .bottomLeft {
-      border: blue 2px solid;
       width: 100%;
       display: flex;
       justify-content: center;
@@ -54,29 +101,116 @@ main {
       }
     }
     .bottomRight {
-      border: pink 2px solid;
       width: 100%;
       display: flex;
       flex-direction: column;
       gap: 15px;
+      @media (max-width: 1080px) {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
 
       .bottomRightTitleComplete {
         display: flex;
         gap: 10px;
+        font-weight: 700;
+        font-size: 32px;
+        color: $purple;
+        @media (max-width: 1080px) {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
       }
       .bottomRightText {
         display: flex;
         flex-direction: column;
         gap: 15px;
+        @media (max-width: 1080px) {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+        .bottomRightTextTechno {
+          color: $lightGreen;
+          font-size: 23px;
+          font-weight: 400;
+          @media (max-width: 446px) {
+            font-size: 16px;
+            text-align: center;
+            display: flex;
+          }
+          @media (max-width: 360px) {
+            font-size: 12px;
+          }
+        }
       }
       .bottomRightBtns {
-        button:nth-child(2n) {
-          background-color: black;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @media (max-width: 1080px) {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 40px;
+        }
+        @media (max-width: 495px) {
+          width: 100%;
+          justify-content: space-between;
+        }
+        @media (max-width: 441px) {
+          gap: 20px;
+        }
+        @media (max-width: 380px) {
+          gap: 10px;
+        }
 
-          img {
-            width: 100px;
-            height: 100px;
+        .bottomRightBtnsTest {
+          height: 60px;
+          padding: 20px;
+          background-color: $purple;
+          color: $white;
+          border: 2px solid $purple;
+          &:hover {
+            background-color: transparent;
           }
+          @media (max-width: 441px) {
+            padding: 10px;
+          }
+        }
+
+        button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 10px;
+          img {
+            height: 60px;
+            width: auto;
+          }
+        }
+        .bottomRightBtnAllowed {
+          background-color: $green;
+          border: 2px solid $green;
+          &:hover {
+            background-color: $darkGreen;
+            border: $darkGreen 2px solid;
+          }
+        }
+        .bottomRightBtnForbidden {
+          background-color: $red;
+          border: 2px solid $red;
+          &:hover {
+            background-color: $darkRed;
+            border: $darkRed 2px solid;
+          }
+        }
+
+        img {
+          width: 100px;
+          height: 100px;
         }
       }
     }

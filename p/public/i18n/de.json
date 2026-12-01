@@ -29,7 +29,7 @@
   "P_TEXT_FIVE": "Meine Motivation für die Entwicklung einer mobilen Version von SportPeak mit Ionic war es, mehr potenzielle Nutzer zu erreichen und Sportlern, Trainern und Vereinen jederzeit und überall den Zugang zur Plattform zu ermöglichen. Gleichzeitig wollte ich diese Gelegenheit nutzen, um meine Angular-Kenntnisse zu vertiefen und praktische Erfahrungen in der plattformübergreifenden App-Entwicklung zu sammeln.",
   "P_TEXT_SIX": "Meine Motivation für die Entwicklung einer Desktop-Version von SportPeak mit Electron war es, eine eigenständige Administrationsanwendung mit besonderem Fokus auf Sicherheit, kontrollierte Zugriffsrechte und sichere Datenverwaltung zu schaffen. Gleichzeitig wollte ich meine Angular-Kenntnisse vertiefen und praktische Erfahrungen in der Entwicklung sicherer Desktop-Anwendungen sammeln.",
   "P_TEXT_SEVEN": "Meine Motivation war es, eine digitale Plattform zu schaffen, auf der ich meine Projekte präsentieren, mein technisches Wissen teilen und meine Entwicklung sichtbar machen kann. Gleichzeitig bietet die Webseite die Möglichkeit, neue Technologien zu erkunden und meine erworbenen Fähigkeiten praktisch anzuwenden.",
-  "LIVE_TEST": "Jetzt Ergbnis anschauen",
+  "LIVE_TEST": "Ergebnis anschauen",
   "PROJECT_STATUS_BTN_ALLOWED": "icons/ge_public_repository.svg",
   "PROJECT_STATUS_BTN_FORBIDDEN": "icons/ge_private_repository.svg"
 }

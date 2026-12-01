@@ -10,6 +10,9 @@
 body {
   font-family: 'Inter', sans-serif;
   background-color: $darkBlue;
+  button {
+    cursor: pointer;
+  }
   app-root {
     @include dFjCfC;
   }
