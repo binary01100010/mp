@@ -1,3 +1,28 @@
+@mixin dFtC {
+  display: flex;
+  text-align: center;
+}
+
+@mixin dFfCO {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin dFjS {
+  display: flex;
+  justify-content: space-between;
+}
+
+@mixin dFjEN {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@mixin dFjC {
+  display: flex;
+  justify-content: center;
+}
+
 @mixin dFjSaC {
   display: flex;
   justify-content: space-between;
@@ -27,30 +52,10 @@
   align-items: center;
 }
 
-@mixin dFjCaCfC {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-}
-
 @mixin dFjEaC {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-}
-@mixin dFjCaSfC {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  flex-direction: column;
-}
-
-@mixin dFjSaCfC {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  flex-direction: column;
 }
 
 @mixin dFjENfC {
@@ -75,4 +80,25 @@
   display: flex;
   justify-content: flex-end;
   align-items: center;
+}
+
+@mixin dFjCaCfC {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+@mixin dFjCaSfC {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+@mixin dFjSaCfC {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
 }

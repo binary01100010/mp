@@ -1,59 +1,90 @@
-<main>
+<!-- aria-labelledby verknüpft ein HTML-Element mit einem anderen HTML-Element, dessen Text als
+zugängliche Bezeichnung für Screenreader verwendet wird. -->
+<main aria-labelledby="portfolioTitle">
   <div class="top">
     <div class="title">
-      <div class="titleLineLeft"></div>
-      <h2>{{ 'PORTFOLIO' | translate }}</h2>
-      <div class="titleLineRight"></div>
+      <!-- aria-hidden="true" sorgt dafür, dass ein HTML-Element und seine Kinderelemente von
+      Screenreadern ignoriert werden. -->
+      <div class="titleLineLeft" aria-hidden="true"></div>
+      <h2 id="portfolioTitle">{{ 'PORTFOLIO' | translate }}</h2>
+      <div class="titleLineRight" aria-hidden="true"></div>
     </div>
+
     <p>{{ 'P_TEXT_ONE' | translate }}</p>
   </div>
+
   @for (element of elements; track element; let idx = $index, e = $even) {
     <div class="bottom">
       <div class="bottomLeft">
-        <img src="{{ elements[idx].projectIMG }}" alt="base picture of project" />
+        <img [src]="elements[idx].projectIMG" [alt]="elements[idx].projectName" />
       </div>
+
       <div class="bottomRight">
         <div class="bottomRightTitleComplete">
           @if (elements[idx].projectName) {
-            <h5 class="bottomRightTitle">{{ elements[idx].projectName }}</h5>
+            <h5 class="bottomRightTitle">
+              {{ elements[idx].projectName }}
+            </h5>
           } @else {
-            <p>Not today</p>
+            <p>{{ 'PROJECT_NAME_MISSING' | translate }}</p>
           }
+
           @if (elements[idx].projectType) {
-            <h5 class="bottomRightTitle">{{ elements[idx].projectType | translate }}</h5>
+            <h5 class="bottomRightTitle">
+              {{ elements[idx].projectType | translate }}
+            </h5>
           } @else {
-            <p>Element not found.</p>
+            <p>{{ 'PROJECT_TYPE_MISSING' | translate }}</p>
           }
         </div>
+
         <div class="bottomRightText">
           @if (elements[idx].projectTechno) {
-            <p class="bottomRightTextTechno">{{ elements[idx].projectTechno }}</p>
+            <p class="bottomRightTextTechno">
+              {{ elements[idx].projectTechno }}
+            </p>
           } @else {
-            <p>Lets see</p>
+            <p>{{ 'PROJECT_TECHNO_MISSING' | translate }}</p>
           }
 
           @if (elements[idx].projectMotivation) {
-            <p class="bottomRightTextSummary">{{ elements[idx].projectMotivation | translate }}</p>
+            <p class="bottomRightTextSummary">
+              {{ elements[idx].projectMotivation | translate }}
+            </p>
           } @else {
-            <p>Hello peopole</p>
+            <p>{{ 'PROJECT_MOTIVATION_MISSING' | translate }}</p>
           }
         </div>
+
         <div class="bottomRightBtns">
           @if (elements[idx].projectTest) {
-            <button class="bottomRightBtnsTest">{{ elements[idx].projectTest | translate }}</button>
+            <button type="button" class="bottomRightBtnsTest">
+              {{ elements[idx].projectTest | translate }}
+            </button>
           } @else {
-            <p>Heute nicht</p>
+            <p>{{ 'PROJECT_TEST_MISSING' | translate }}</p>
           }
+
           @if (elements[idx].projectStatus === 'Allowed') {
-            <button class="bottomRightBtnAllowed">
+            <!-- [attr.aria-label] weist einem HTML-Element in Angular eine dynamische Bezeichnung für Screenreader zu, die auf der Webseite nicht sichtbar ist. -->
+            <button
+              type="button"
+              class="bottomRightBtnAllowed"
+              [attr.aria-label]="'OPEN_REPOSITORY' | translate"
+            >
               <img [src]="elements[idx].projectStatusBtnAllowed | translate" alt="" />
             </button>
           } @else if (elements[idx].projectStatus === 'Forbidden') {
-            <button class="bottomRightBtnForbidden">
+            <button
+              type="button"
+              class="bottomRightBtnForbidden"
+              [attr.aria-label]="'REPOSITORY_UNAVAILABLE' | translate"
+              disabled
+            >
               <img [src]="elements[idx].projectStatusBtnForbidden | translate" alt="" />
             </button>
           } @else {
-            <p>Versuche es später noch einmal</p>
+            <p>{{ 'PROJECT_STATUS_MISSING' | translate }}</p>
           }
         </div>
       </div>

@@ -2,61 +2,76 @@
 
 main {
   @include dFjCaCfC;
+
   color: $white;
+
   gap: 20px;
   padding-bottom: 30px;
   .top {
     @include dFjENfC;
+
     width: 100%;
     gap: 50px;
-    @media (max-width: 492px) {
+    @media (max-width: $smartphoneResponsiv) {
       justify-content: center;
     }
     p {
-      display: flex;
-      justify-content: flex-end;
+      @include dFjEN;
+
       padding: 0px 100px;
-      @media (max-width: 795px) {
-        padding: 0px 25px;
+
+      @media (max-width: $hamburgerMenuResponsiv) {
+        padding: 0px $smallResponsivPadding;
       }
     }
     .title {
       @include dFjENaC;
+
       gap: 30px;
       width: 100%;
-      @media (max-width: 492px) {
+
+      @media (max-width: $smartphoneResponsiv) {
         justify-content: center;
       }
 
       .titleLineLeft {
         width: 100px;
         height: 4px;
-        background-color: $purple;
         border-radius: 100px;
+
+        background-color: $purple;
+
         @media (max-width: 950px) {
           width: 70px;
         }
-        @media (max-width: 750px) {
+
+        @media (max-width: $hamburgerMenuResponsiv) {
           display: none;
         }
       }
+
       h2 {
         font-size: 90px;
         font-weight: 700;
+
         @media (max-width: 575px) {
           font-size: 70px;
         }
-        @media (max-width: 492px) {
+
+        @media (max-width: $smartphoneResponsiv) {
+          @include dFjEN;
+
           width: 100%;
-          display: flex;
-          justify-content: center;
         }
       }
+
       .titleLineRight {
         width: 400px;
         height: 4px;
-        background-color: $purple;
         border-radius: 100px;
+
+        background-color: $purple;
+
         @media (max-width: 950px) {
           width: 200px;
         }
@@ -71,16 +86,18 @@ main {
   }
 
   .bottom {
-    display: flex;
-    justify-content: space-between;
-    padding: 60px 100px;
+    @include dFjS;
+
     width: 100%;
+    padding: 60px 100px;
+
     @media (max-width: 1080px) {
       flex-direction: column;
     }
-    @media (max-width: 795px) {
-      padding: 0px 25px;
+    @media (max-width: $hamburgerMenuResponsiv) {
+      padding: 0px $smallResponsivPadding;
     }
+
     .bottomLeft {
       width: 100%;
       @include dFjSTaC;
@@ -93,10 +110,11 @@ main {
         height: auto;
       }
     }
+
     .bottomRight {
+      @include dFfCO;
+
       width: 100%;
-      display: flex;
-      flex-direction: column;
       gap: 37px;
       @media (max-width: 1080px) {
         @include dFjCaC;
@@ -104,35 +122,41 @@ main {
 
       .bottomRightTitleComplete {
         display: flex;
+
         gap: 10px;
         font-weight: 700;
         font-size: 32px;
+
         color: $purple;
         @media (max-width: 1080px) {
           @include dFjCaC;
         }
       }
+
       .bottomRightText {
-        display: flex;
-        flex-direction: column;
+        @include dFfCO;
+
         gap: 15px;
         @media (max-width: 1080px) {
           @include dFjCaC;
         }
+
         .bottomRightTextTechno {
-          color: $lightGreen;
           font-size: 23px;
           font-weight: 400;
+
+          color: $lightGreen;
           @media (max-width: 446px) {
+            @include dFtC;
+
             font-size: 16px;
-            text-align: center;
-            display: flex;
           }
           @media (max-width: 360px) {
             font-size: 12px;
           }
         }
       }
+
       .bottomRightBtns {
         @include dFjSaC;
         @media (max-width: 1080px) {
@@ -153,6 +177,7 @@ main {
         .bottomRightBtnsTest {
           height: 60px;
           padding: 20px;
+
           background-color: $purple;
           color: $white;
           border: 2px solid $purple;
@@ -176,6 +201,7 @@ main {
             width: auto;
           }
         }
+
         .bottomRightBtnAllowed {
           background-color: $green;
           border: 2px solid $green;
