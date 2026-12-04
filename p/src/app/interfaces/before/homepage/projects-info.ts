@@ -1,3 +1,5 @@
+type forElements = Record<string, string>;
+
 export interface ProjectsInfo {
   projectName: string;
   projectType: string;

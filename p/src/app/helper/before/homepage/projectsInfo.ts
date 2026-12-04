@@ -1,6 +1,9 @@
 import { ProjectsInfo } from '../../../interfaces/before/homepage/projects-info';
 
-export const projectsInfoArray: ProjectsInfo[] = [
+// keyof übernimmt die Schlüssel vom Objekt.
+type forElements = Record<keyof ProjectsInfo, string | number>;
+
+export const projectsInfoArray: forElements[] = [
   {
     projectName: 'Sportpeak',
     projectType: 'WEBSITE',
