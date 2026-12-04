@@ -11,19 +11,12 @@ main {
     @include dFjENfC;
 
     width: 100%;
-    gap: 50px;
+    gap: 20px;
+
     @media (max-width: $smartphoneResponsiv) {
       justify-content: center;
     }
-    p {
-      @include dFjEN;
 
-      padding: 0px 100px;
-
-      @media (max-width: $hamburgerMenuResponsiv) {
-        padding: 0px $smallResponsivPadding;
-      }
-    }
     .title {
       @include dFjENaC;
 
@@ -31,7 +24,6 @@ main {
       width: 100%;
 
       @media (max-width: $smartphoneResponsiv) {
-        justify-content: center;
       }
 
       .titleLineLeft {
@@ -51,7 +43,7 @@ main {
       }
 
       h2 {
-        font-size: 90px;
+        font-size: $basicTitleTwo;
         font-weight: 700;
 
         @media (max-width: 575px) {
@@ -59,7 +51,7 @@ main {
         }
 
         @media (max-width: $smartphoneResponsiv) {
-          @include dFjEN;
+          @include dFjCaC;
 
           width: 100%;
         }
@@ -81,6 +73,15 @@ main {
         @media (max-width: 492px) {
           display: none;
         }
+      }
+    }
+    p {
+      @include dFjEN;
+
+      padding: 0px 100px;
+
+      @media (max-width: $hamburgerMenuResponsiv) {
+        padding: 0px $smallResponsivPadding;
       }
     }
   }
