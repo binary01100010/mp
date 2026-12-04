@@ -6,7 +6,7 @@ export const projectsInfoArray: ProjectsInfo[] = [
   {
     projectName: 'Sportpeak',
     projectType: 'WEBSITE',
-    projectTechno: 'Angular|TypeScript|Supabase',
+    projectTechno: '@use Angular TypeScript Supabase',
     projectMotivation: 'P_TEXT_FOUR',
     projectIMG: 'icons/pc_sportpeak.png',
     projectGitHubLink: 'https://github.com/binary01100010',
@@ -18,7 +18,7 @@ export const projectsInfoArray: ProjectsInfo[] = [
   {
     projectName: 'Sportpeak',
     projectType: 'MOBILE',
-    projectTechno: 'Ionic|Angular|TypeScript|Supabase',
+    projectTechno: '@use Ionic Angular TypeScript Supabase',
     projectMotivation: 'P_TEXT_FIVE',
     projectIMG: 'icons/telefon_sportpeak.png',
     projectGitHubLink: 'https://github.com/binary01100010',
@@ -30,7 +30,7 @@ export const projectsInfoArray: ProjectsInfo[] = [
   {
     projectName: 'Sportpeak',
     projectType: 'Desktop',
-    projectTechno: 'Electron|Angular|TypeScript|Supabase',
+    projectTechno: '@use Electron Angular TypeScript Supabase',
     projectMotivation: 'P_TEXT_SIX',
     projectIMG: 'icons/pc_sportpeak.png',
     projectGitHubLink: 'https://github.com/binary01100010',
@@ -42,7 +42,7 @@ export const projectsInfoArray: ProjectsInfo[] = [
   {
     projectName: 'Portfolio',
     projectType: 'WEBSITE',
-    projectTechno: 'Angular|TypeScript|Supabase',
+    projectTechno: '@use Angular TypeScript Supabase',
     projectMotivation: 'P_TEXT_SEVEN',
     projectIMG: 'icons/pc_portfolio.png',
     projectGitHubLink: 'https://github.com/binary01100010/mp',
