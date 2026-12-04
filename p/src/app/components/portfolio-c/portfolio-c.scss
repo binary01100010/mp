@@ -1,7 +1,7 @@
 @use '../../styles/index' as *;
 
 main {
-  @include dFjCaCfC;
+  @include dFjCaCfCO;
 
   color: $white;
 
@@ -106,7 +106,7 @@ main {
         justify-content: center;
       }
       img {
-        width: 200px;
+        width: 400px;
         height: auto;
       }
     }
@@ -115,7 +115,7 @@ main {
       @include dFfCO;
 
       width: 100%;
-      gap: 37px;
+      gap: 20px;
       @media (max-width: 1080px) {
         @include dFjCaC;
       }
