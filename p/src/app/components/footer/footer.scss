@@ -46,7 +46,7 @@ footer {
 @media (max-width: 390px) {
   footer {
     .footerContent {
-      @include dFjCaCfC;
+      @include dFjCaCfCO;
 
       gap: 20px;
       .footerContentLeft {
@@ -56,7 +56,7 @@ footer {
         @include dFjCaC;
       }
       .footerContentRight {
-        @include dFjCaCfC;
+        @include dFjCaCfCO;
         color: $white;
         gap: 20px;
       }
