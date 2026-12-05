@@ -186,7 +186,6 @@ section {
         display: flex;
 
         gap: 40px;
-        width: 100%;
 
         padding-top: 30px;
 
@@ -203,6 +202,8 @@ section {
 
         @media (max-width: 441px) {
           width: 100%;
+          gap: 10px;
+          flex-direction: column;
         }
 
         @media (max-width: 365px) {
@@ -211,11 +212,6 @@ section {
 
         @media (max-width: 350px) {
           padding: 20px 0px 0px 0px;
-        }
-
-        @media (max-width: 320px) {
-          gap: 20px;
-          flex-direction: column;
         }
 
         // Gemeinsame Styles für button und a.
