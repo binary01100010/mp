@@ -218,31 +218,15 @@ section {
           flex-direction: column;
         }
 
+        // Gemeinsame Styles für button und a.
+        button,
         a {
-          text-decoration: none;
-        }
-
-        .bottomRightBtnsTest {
-          height: 60px;
-          padding: 20px;
-
-          background-color: $purple;
-          color: $white;
-          border: 2px solid $purple;
-
-          &:hover {
-            background-color: transparent;
-          }
-
-          @media (max-width: 441px) {
-            padding: 10px;
-          }
-        }
-
-        button {
           @include dFjCaC;
-
           @include basicButton;
+
+          text-decoration: none;
+          cursor: pointer;
+
           @media (max-width: 441px) {
             gap: 20px;
             width: 100%;
@@ -262,13 +246,30 @@ section {
           }
         }
 
+        .bottomRightBtnsTest {
+          height: 60px;
+          padding: 20px;
+
+          background-color: $purple;
+          color: $white;
+          border: 2px solid $purple;
+
+          &:hover {
+            background-color: transparent;
+          }
+
+          @media (max-width: 441px) {
+            padding: 10px;
+          }
+        }
+
         .bottomRightBtnAllowed {
           background-color: $green;
           border: 2px solid $green;
 
           &:hover {
             background-color: $darkGreen;
-            border: $darkGreen 2px solid;
+            border: 2px solid $darkGreen;
           }
         }
 
@@ -277,13 +278,8 @@ section {
           border: 2px solid $red;
 
           &:hover {
-            cursor: none;
+            cursor: pointer;
           }
-        }
-
-        img {
-          width: 100px;
-          height: 100px;
         }
       }
     }
