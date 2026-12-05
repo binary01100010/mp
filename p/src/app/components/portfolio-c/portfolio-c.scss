@@ -1,12 +1,13 @@
 @use '../../styles/index' as *;
 
-main {
+section {
   @include dFjCaCfCO;
 
   color: $white;
 
   gap: 20px;
   padding-bottom: 30px;
+
   .top {
     @include dFjENfC;
 
@@ -67,14 +68,17 @@ main {
         @media (max-width: 950px) {
           width: 200px;
         }
+
         @media (max-width: 750px) {
           width: 100px;
         }
+
         @media (max-width: 492px) {
           display: none;
         }
       }
     }
+
     p {
       @include dFjEN;
 
@@ -95,6 +99,7 @@ main {
     @media (max-width: 1080px) {
       flex-direction: column;
     }
+
     @media (max-width: $hamburgerMenuResponsiv) {
       padding: 0px $smallResponsivPadding;
     }
@@ -102,13 +107,19 @@ main {
     .bottomLeft {
       width: 100%;
       @include dFjSTaC;
+
+      // Standardabstand von figure entfernen.
+      margin: 0;
       padding: 30px;
+
       @media (max-width: 1080px) {
         justify-content: center;
       }
+
       img {
         width: 400px;
         height: auto;
+
         @media (max-width: 400px) {
           width: 300px;
         }
@@ -120,6 +131,7 @@ main {
 
       width: 100%;
       gap: 10px;
+
       @media (max-width: 1080px) {
         @include dFjCaC;
       }
@@ -132,6 +144,14 @@ main {
         font-size: 32px;
 
         color: $purple;
+
+        // Standardformatierung von h3 anpassen.
+        .bottomRightTitle {
+          font-size: inherit;
+          font-weight: inherit;
+          margin: 0;
+        }
+
         @media (max-width: 1080px) {
           @include dFjCaC;
         }
@@ -141,6 +161,7 @@ main {
         @include dFfCO;
 
         gap: 25px;
+
         @media (max-width: 1080px) {
           @include dFjCaC;
         }
@@ -152,6 +173,7 @@ main {
           font-weight: 400;
 
           color: $lightGreen;
+
           @media (max-width: 446px) {
             @include dFtC;
 
@@ -165,14 +187,18 @@ main {
         gap: 40px;
 
         padding-top: 30px;
+
         @media (max-width: 1080px) {
           @include dFjCaC;
+
           gap: 40px;
         }
+
         @media (max-width: 495px) {
           justify-content: space-between;
           gap: 20px;
         }
+
         @media (max-width: 441px) {
           width: 100%;
         }
@@ -180,12 +206,18 @@ main {
         @media (max-width: 365px) {
           padding: 20px 10px 0px 10px;
         }
+
         @media (max-width: 350px) {
           padding: 20px 0px 0px 0px;
         }
+
         @media (max-width: 320px) {
           gap: 20px;
           flex-direction: column;
+        }
+
+        a {
+          text-decoration: none;
         }
 
         .bottomRightBtnsTest {
@@ -195,9 +227,11 @@ main {
           background-color: $purple;
           color: $white;
           border: 2px solid $purple;
+
           &:hover {
             background-color: transparent;
           }
+
           @media (max-width: 441px) {
             padding: 10px;
           }
@@ -220,6 +254,7 @@ main {
           @media (max-width: 320px) {
             width: 100%;
           }
+
           img {
             height: 60px;
             width: auto;
@@ -229,14 +264,17 @@ main {
         .bottomRightBtnAllowed {
           background-color: $green;
           border: 2px solid $green;
+
           &:hover {
             background-color: $darkGreen;
             border: $darkGreen 2px solid;
           }
         }
+
         .bottomRightBtnForbidden {
           background-color: $red;
           border: 2px solid $red;
+
           &:hover {
             cursor: none;
           }

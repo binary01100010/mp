@@ -7,8 +7,9 @@ export interface ProjectsInfo {
   projectMotivation: string;
   projectIMG: string;
   projectGitHubLink: string;
-  projectTest: string;
+  projectTest?: string;
   projectStatus: string;
   projectStatusBtnAllowed: string;
   projectStatusBtnForbidden: string;
+  projectPrivateRepo: boolean;
 }

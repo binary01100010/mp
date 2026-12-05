@@ -1,7 +1,7 @@
 <!-- aria-labelledby verknüpft ein HTML-Element mit einem anderen HTML-Element, dessen Text als
 zugängliche Bezeichnung für Screenreader verwendet wird. -->
-<main aria-labelledby="portfolioTitle">
-  <div class="top">
+<section aria-labelledby="portfolioTitle">
+  <header class="top">
     <div class="title">
       <!-- aria-hidden="true" sorgt dafür, dass ein HTML-Element und seine Kinderelemente von
       Screenreadern ignoriert werden. -->
@@ -11,32 +11,32 @@ zugängliche Bezeichnung für Screenreader verwendet wird. -->
     </div>
 
     <p>{{ 'P_TEXT_ONE' | translate }}</p>
-  </div>
+  </header>
 
   @for (element of elements; track element; let idx = $index, e = $even) {
-    <div class="bottom">
-      <div class="bottomLeft">
+    <article class="bottom">
+      <figure class="bottomLeft">
         <img [src]="elements[idx].projectIMG" [alt]="elements[idx].projectName" />
-      </div>
+      </figure>
 
       <div class="bottomRight">
-        <div class="bottomRightTitleComplete">
+        <header class="bottomRightTitleComplete">
           @if (elements[idx].projectName) {
-            <h5 class="bottomRightTitle">
+            <h3 class="bottomRightTitle">
               {{ elements[idx].projectName }}
-            </h5>
+            </h3>
           } @else {
             <p>{{ 'PROJECT_NAME_MISSING' | translate }}</p>
           }
 
           @if (elements[idx].projectType) {
-            <h5 class="bottomRightTitle">
+            <h3 class="bottomRightTitle">
               {{ elements[idx].projectType | translate }}
-            </h5>
+            </h3>
           } @else {
             <p>{{ 'PROJECT_TYPE_MISSING' | translate }}</p>
           }
-        </div>
+        </header>
 
         <div class="bottomRightText">
           @if (elements[idx].projectTechno) {
@@ -56,13 +56,13 @@ zugängliche Bezeichnung für Screenreader verwendet wird. -->
           }
         </div>
 
-        <div class="bottomRightBtns">
+        <footer class="bottomRightBtns">
           @if (elements[idx].projectTest) {
-            <button type="button" class="bottomRightBtnsTest">
-              {{ elements[idx].projectTest | translate }}
-            </button>
-          } @else {
-            <p>{{ 'PROJECT_TEST_MISSING' | translate }}</p>
+            <a [href]="elements[idx].projectGitHubLink" target="_blank">
+              <button type="button" class="bottomRightBtnsTest">
+                {{ elements[idx].projectTest | translate }}
+              </button>
+            </a>
           }
 
           @if (elements[idx].projectStatus === 'Allowed') {
@@ -86,10 +86,10 @@ zugängliche Bezeichnung für Screenreader verwendet wird. -->
           } @else {
             <p>{{ 'PROJECT_STATUS_MISSING' | translate }}</p>
           }
-        </div>
+        </footer>
       </div>
-    </div>
+    </article>
   } @empty {
     <p>{{ 'P_TEXT_TWO' | translate }}</p>
   }
-</main>
+</section>

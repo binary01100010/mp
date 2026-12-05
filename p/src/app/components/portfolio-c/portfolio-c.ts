@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { projectsInfoArray } from '../../helper/before/homepage/projectsInfo';
 
@@ -10,4 +10,10 @@ import { projectsInfoArray } from '../../helper/before/homepage/projectsInfo';
 })
 export class PortfolioC {
   elements = projectsInfoArray;
+
+  privateRepo = signal(true);
+
+  functionPrivateRepo(): Boolean {
+    return true;
+  }
 }
