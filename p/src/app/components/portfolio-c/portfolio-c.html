@@ -58,31 +58,34 @@ zugängliche Bezeichnung für Screenreader verwendet wird. -->
 
         <footer class="bottomRightBtns">
           @if (elements[idx].projectTest) {
-            <a [href]="elements[idx].projectGitHubLink" target="_blank">
-              <button type="button" class="bottomRightBtnsTest">
-                {{ elements[idx].projectTest | translate }}
-              </button>
-            </a>
+            <button type="button" class="bottomRightBtnsTest">
+              {{ elements[idx].projectTest | translate }}
+            </button>
           }
 
           @if (elements[idx].projectStatus === 'Allowed') {
-            <!-- [attr.aria-label] weist einem HTML-Element in Angular eine dynamische Bezeichnung für Screenreader zu, die auf der Webseite nicht sichtbar ist. -->
-            <button
-              type="button"
+            <!-- [attr.aria-label] weist einem HTML-Element in Angular
+            eine dynamische Bezeichnung für Screenreader zu,
+            die auf der Webseite nicht sichtbar ist. -->
+            <a
+              [href]="elements[idx].projectGitHubLink"
+              target="_blank"
+              rel="noopener noreferrer"
               class="bottomRightBtnAllowed"
               [attr.aria-label]="'OPEN_REPOSITORY' | translate"
             >
               <img [src]="elements[idx].projectStatusBtnAllowed | translate" alt="" />
-            </button>
+            </a>
           } @else if (elements[idx].projectStatus === 'Forbidden') {
-            <button
-              type="button"
+            <a
+              [href]="elements[idx].projectGitHubLink"
+              target="_blank"
+              rel="noopener noreferrer"
               class="bottomRightBtnForbidden"
               [attr.aria-label]="'REPOSITORY_UNAVAILABLE' | translate"
-              disabled
             >
               <img [src]="elements[idx].projectStatusBtnForbidden | translate" alt="" />
-            </button>
+            </a>
           } @else {
             <p>{{ 'PROJECT_STATUS_MISSING' | translate }}</p>
           }

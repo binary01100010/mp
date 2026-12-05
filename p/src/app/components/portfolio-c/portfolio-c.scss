@@ -184,7 +184,9 @@ section {
 
       .bottomRightBtns {
         display: flex;
+
         gap: 40px;
+        width: 100%;
 
         padding-top: 30px;
 
@@ -241,7 +243,6 @@ section {
           @include dFjCaC;
 
           @include basicButton;
-
           @media (max-width: 441px) {
             gap: 20px;
             width: 100%;

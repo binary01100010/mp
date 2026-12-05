@@ -10,10 +10,4 @@ import { projectsInfoArray } from '../../helper/before/homepage/projectsInfo';
 })
 export class PortfolioC {
   elements = projectsInfoArray;
-
-  privateRepo = signal(true);
-
-  functionPrivateRepo(): Boolean {
-    return true;
-  }
 }
