@@ -1,12 +1,28 @@
-<section>
-  <div>
-    <!-- ForSchleife -->
-    <article></article>
+<section class="main">
+  <div class="mainTop">
+    @for (element of elements; track element; let idx = $index) {
+      <article class="mainTopContent">
+        <div class="mainTopContentLeft">
+          <div class="mainTopConentLeftExper">text</div>
+          <div class="mainTopContentLeftBottom">
+            <div class="mainTopContentLeftBotttomLine"></div>
+            <div class="mainTopContentLeftBotttomName"></div>
+            <div class="mainTopContentLeftBottomType"></div>
+          </div>
+        </div>
+        <div class="mainTopContentRight">
+          <img src="" alt="" />
+          <div class="mainTopContentRightLine"></div>
+        </div>
+      </article>
+    }
   </div>
-  <div>
-    <div></div>
-    <div></div>
-    <!-- Anzahl der Punkte bezogen auf die Anzahl des Indexes -->
-    <div></div>
+  <div class="mainBottom">
+    <div class="mainBottomArrowLeft"></div>
+    @for (element of elements; track element; let idx = $index) {
+      <div class="mainBottomCurrentCircle"></div>
+    }
+
+    <div class="mainBottomArrowRight"></div>
   </div>
 </section>
