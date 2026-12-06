@@ -3,17 +3,20 @@ import { OpinionsSliderInfo } from '../../../interfaces/before/homepage/opinions
 export const opinionsSliderInfo: OpinionsSliderInfo[] = [
   {
     name: 'Benjamin Blarr',
-    text: '',
+    text: 'OPIONEN_BENJAMIN',
     typePerson: 'Former student with me',
+    img: '',
   },
   {
     name: 'Vadim Cebanu',
-    text: '',
+    text: 'OPIONEN_VADIM',
     typePerson: 'Former student with me',
+    img: '',
   },
   {
     name: 'Serhat Ozcakir',
-    text: '',
+    text: 'OPIONEN_SERHAT',
     typePerson: 'Former student with me',
+    img: '',
   },
 ];
