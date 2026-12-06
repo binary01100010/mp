@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { opinionsSliderInfo } from '../../helper/before/homepage/opinionsSliderInfo';
 
 @Component({
   selector: 'app-opinions-slider',
@@ -6,4 +7,6 @@ import { Component } from '@angular/core';
   templateUrl: './opinions-slider.html',
   styleUrl: './opinions-slider.scss',
 })
-export class OpinionsSlider {}
+export class OpinionsSlider {
+  elements = opinionsSliderInfo;
+}
