@@ -8,6 +8,7 @@ import { MainPresentation } from './components/main-presentation/main-presentati
 import { AboutMe } from './components/about-me/about-me';
 import { MySkills } from './components/my-skills/my-skills';
 import { PortfolioC } from './components/portfolio-c/portfolio-c';
+import { OpinionsSlider } from './components/opinions-slider/opinions-slider';
 
 @Component({
   selector: 'app-root',
@@ -20,6 +21,7 @@ import { PortfolioC } from './components/portfolio-c/portfolio-c';
     AboutMe,
     MySkills,
     PortfolioC,
+    OpinionsSlider,
   ],
   templateUrl: './app.html',
   styleUrl: './app.scss',
