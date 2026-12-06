@@ -3,12 +3,12 @@
     @for (element of elements; track element; let idx = $index) {
       <article class="mainTopContent">
         <div class="mainTopContentLeft">
-          <div class="mainTopConentLeftExper">text</div>
-          <div class="mainTopContentLeftBottom">
+          <blockquote class="mainTopConentLeftExper">text</blockquote>
+          <footer class="mainTopContentLeftBottom">
             <div class="mainTopContentLeftBotttomLine"></div>
-            <div class="mainTopContentLeftBotttomName"></div>
-            <div class="mainTopContentLeftBottomType"></div>
-          </div>
+            <p class="mainTopContentLeftBotttomName"></p>
+            <p class="mainTopContentLeftBottomType"></p>
+          </footer>
         </div>
         <div class="mainTopContentRight">
           <img src="" alt="" />
@@ -18,11 +18,11 @@
     }
   </div>
   <div class="mainBottom">
-    <div class="mainBottomArrowLeft"></div>
+    <button class="mainBottomArrowLeft"></button>
     @for (element of elements; track element; let idx = $index) {
       <div class="mainBottomCurrentCircle"></div>
     }
 
-    <div class="mainBottomArrowRight"></div>
+    <button class="mainBottomArrowRight"></button>
   </div>
 </section>
