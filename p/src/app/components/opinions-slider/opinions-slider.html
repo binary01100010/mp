@@ -11,18 +11,20 @@
           </footer>
         </div>
         <div class="mainTopRight">
-          <img [src]="element.img" alt="" />
+          <picture>
+            <img [src]="element.img" alt="" />
+          </picture>
           <div class="mainTopRightLine"></div>
         </div>
       </div>
     }
   }
   <div class="mainBottom">
-    <button class="mainBottomArrowLeft"></button>
+    <button class="mainBottomArrowLeft">&#8592;</button>
     @for (element of elements; track element; let idx = $index) {
       <div class="mainBottomCurrentCircle"></div>
     }
 
-    <button class="mainBottomArrowRight"></button>
+    <button class="mainBottomArrowRight">&#8594;</button>
   </div>
 </section>
