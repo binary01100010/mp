@@ -1,22 +1,22 @@
 <section class="main">
-  <div class="mainTop">
-    @for (element of elements; track element; let idx = $index) {
-      <article class="mainTopContent">
-        <div class="mainTopContentLeft">
-          <blockquote class="mainTopConentLeftExper">text</blockquote>
-          <footer class="mainTopContentLeftBottom">
-            <div class="mainTopContentLeftBotttomLine"></div>
-            <p class="mainTopContentLeftBotttomName"></p>
-            <p class="mainTopContentLeftBottomType"></p>
+  @for (element of elements; track element; let idx = $index) {
+    @if (currentIndex() === idx) {
+      <div class="mainTop">
+        <div class="mainTopLeft">
+          <blockquote class="mainTopLeftExper">{{ element.text | translate }}</blockquote>
+          <footer class="mainTopLeftBottom">
+            <div class="mainTopLeftBotttomLine"></div>
+            <p class="mainTopLeftBotttomName">{{ element.name }}</p>
+            <p class="mainTopLeftBottomType">{{ element.typePerson | translate }}</p>
           </footer>
         </div>
-        <div class="mainTopContentRight">
-          <img src="" alt="" />
-          <div class="mainTopContentRightLine"></div>
+        <div class="mainTopRight">
+          <img [src]="element.img" alt="" />
+          <div class="mainTopRightLine"></div>
         </div>
-      </article>
+      </div>
     }
-  </div>
+  }
   <div class="mainBottom">
     <button class="mainBottomArrowLeft"></button>
     @for (element of elements; track element; let idx = $index) {

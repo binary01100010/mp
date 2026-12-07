@@ -1,3 +1,13 @@
+@use '../../styles/index' as *;
+
 .main {
   border: solid red 2px;
+  @include dFjCaCfCO;
+  .mainTop {
+    @include dFjSaC;
+    .mainTop {
+      .mainTopLeft {
+      }
+    }
+  }
 }
