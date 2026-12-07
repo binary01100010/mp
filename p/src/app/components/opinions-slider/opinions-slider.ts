@@ -16,14 +16,18 @@ export class OpinionsSlider {
   // Array indices start at 0.
   // Array length counts the number of elements, starting at 0 for an empty array.
   sliderIndexLeft(): void {
-    this.currentIndex() === 0
-      ? this.currentIndex.set(this.elements.length - 1)
-      : this.currentIndex.update((a) => a - 1);
+    if (this.currentIndex() === 0) {
+      this.currentIndex.set(this.elements.length - 1);
+    } else {
+      this.currentIndex.update((a) => a - 1);
+    }
   }
 
   sliderIndexRight(): void {
-    this.currentIndex() === this.elements.length - 1
-      ? this.currentIndex.set(0)
-      : this.currentIndex.update((a) => a + 1);
+    if (this.currentIndex() === this.elements.length - 1) {
+      this.currentIndex.set(0);
+    } else {
+      this.currentIndex.update((a) => a + 1);
+    }
   }
 }

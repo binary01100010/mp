@@ -22,7 +22,7 @@
   <div class="mainBottom">
     <button class="mainBottomArrowLeft" (click)="sliderIndexLeft()">&#8592;</button>
     @for (element of elements; track element; let idx = $index) {
-      <div class="mainBottomCurrentCircle"></div>
+      <div class="mainBottomCurrentCircle" [class.active]="currentIndex() === idx"></div>
     }
 
     <button class="mainBottomArrowRight" (click)="sliderIndexRight()">&#8594;</button>
