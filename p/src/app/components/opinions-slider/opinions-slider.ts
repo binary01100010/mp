@@ -11,5 +11,19 @@ import { translate, TranslatePipe } from '@ngx-translate/core';
 export class OpinionsSlider {
   elements = opinionsSliderInfo;
 
-  currentIndex = signal(2);
+  currentIndex = signal(0);
+
+  // Array indices start at 0.
+  // Array length counts the number of elements, starting at 0 for an empty array.
+  sliderIndexLeft(): void {
+    this.currentIndex() === 0
+      ? this.currentIndex.set(this.elements.length - 1)
+      : this.currentIndex.update((a) => a - 1);
+  }
+
+  sliderIndexRight(): void {
+    this.currentIndex() === this.elements.length - 1
+      ? this.currentIndex.set(0)
+      : this.currentIndex.update((a) => a + 1);
+  }
 }

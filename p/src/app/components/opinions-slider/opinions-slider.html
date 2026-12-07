@@ -20,11 +20,11 @@
     }
   }
   <div class="mainBottom">
-    <button class="mainBottomArrowLeft">&#8592;</button>
+    <button class="mainBottomArrowLeft" (click)="sliderIndexLeft()">&#8592;</button>
     @for (element of elements; track element; let idx = $index) {
       <div class="mainBottomCurrentCircle"></div>
     }
 
-    <button class="mainBottomArrowRight">&#8594;</button>
+    <button class="mainBottomArrowRight" (click)="sliderIndexRight()">&#8594;</button>
   </div>
 </section>
