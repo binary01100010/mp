@@ -8,16 +8,42 @@
   .mainTop {
     @include dFjSaC;
     padding-left: $bigScreenPaddingSide;
-
     gap: 48px;
+    height: 400px;
+    @media (max-width: 800px) {
+      @include dFjCaCfCR;
+      padding: 0px $bigScreenPaddingSide;
+      gap: 20px;
+      height: 550px;
+    }
+    @media (max-width: $hamburgerMenuResponsiv) {
+      padding: 0px $smallResponsivPadding;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 450px) {
+      height: 650px;
+    }
+    @media (max-width: 350px) {
+      height: 700px;
+    }
+
     .mainTopLeft {
       border: $lightGreen 2px solid;
       border-radius: 32px;
       padding: 48px 96px;
+      @media (max-width: 1050px) {
+        padding: 40px;
+      }
+
       .mainTopLeftBottom {
         @include dFjCaC;
 
         padding-top: 44px;
+        @media (max-width: 1350px) {
+          flex-wrap: wrap;
+          gap: 20px;
+        }
         .mainTopLeftBotttomLine {
           width: 100%;
           height: 4px;
@@ -34,23 +60,33 @@
 
           width: 100%;
           text-align: center;
+          @media (max-width: 424px) {
+            gap: 15px;
+          }
         }
       }
     }
 
     .mainTopRight {
       @include dFjCaC;
+      @media (max-width: 800px) {
+        width: 100%;
+      }
       picture {
         @include dFjCaC;
 
-        width: 272px;
-        height: 272px;
+        width: 250px;
+        height: 250px;
 
         border-radius: 1000px;
         border: 4px solid $purple;
 
         overflow-y: hidden;
         overflow-x: hidden;
+        @media (max-width: 850px) {
+          width: 200px;
+          height: 200px;
+        }
 
         img {
           width: 100%;
@@ -64,6 +100,12 @@
         border-radius: 0px 1000px 1000px 0px;
 
         background-color: $purple;
+        @media (max-width: 900px) {
+          width: 50px;
+        }
+        @media (max-width: 800px) {
+          display: none;
+        }
       }
     }
   }
