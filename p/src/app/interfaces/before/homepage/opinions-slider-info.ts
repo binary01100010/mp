@@ -3,4 +3,5 @@ export interface OpinionsSliderInfo {
   name: string;
   typePerson: string;
   img: string;
+  gitHub: string;
 }
