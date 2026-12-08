@@ -4,7 +4,7 @@ export const opinionsSliderInfo: OpinionsSliderInfo[] = [
   {
     name: 'Benjamin Blarr',
     text: 'OPIONEN_BENJAMIN',
-    typePerson: 'Former student with me',
+    typePerson: 'FORMER_STUDENT',
     img: 'img/opinionsSlider/formerStudents/benjamin.png',
   },
   {

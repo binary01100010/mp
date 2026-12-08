@@ -6,8 +6,9 @@
           <blockquote class="mainTopLeftExper">{{ element.text | translate }}</blockquote>
           <footer class="mainTopLeftBottom">
             <div class="mainTopLeftBotttomLine"></div>
-            <p class="mainTopLeftBotttomName">{{ element.name }}</p>
-            <p class="mainTopLeftBottomType">{{ element.typePerson | translate }}</p>
+            <p class="mainTopLeftBotttomNameType">
+              {{ element.name }} - {{ element.typePerson | translate }}
+            </p>
           </footer>
         </div>
         <div class="mainTopRight">
@@ -20,11 +21,15 @@
     }
   }
   <div class="mainBottom">
-    <button class="mainBottomArrowLeft" (click)="sliderIndexLeft()">&#8592;</button>
+    <button class="mainBottomArrowLeft" (click)="sliderIndexLeft()">
+      <img src="icons/notSpecific/arrow/arrowLeft.svg" alt="" />
+    </button>
     @for (element of elements; track element; let idx = $index) {
       <div class="mainBottomCurrentCircle" [class.active]="currentIndex() === idx"></div>
     }
 
-    <button class="mainBottomArrowRight" (click)="sliderIndexRight()">&#8594;</button>
+    <button class="mainBottomArrowRight" (click)="sliderIndexRight()">
+      <img src="icons/notSpecific/arrow/arrowRight.svg" alt="" />
+    </button>
   </div>
 </section>
