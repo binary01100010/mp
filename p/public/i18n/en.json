@@ -34,8 +34,8 @@
   "MOBILE": "Smartphone",
   "LIVE_TEST": "Live test",
 
-  "PROJECT_STATUS_BTN_ALLOWED": "icons/en_public_repository.svg",
-  "PROJECT_STATUS_BTN_FORBIDDEN": "icons/en_private_repository.svg",
+  "PROJECT_STATUS_BTN_ALLOWED": "icons/specific/portfolio/en_public_repository.svg",
+  "PROJECT_STATUS_BTN_FORBIDDEN": "icons/specific/portfolio/en_private_repository.svg",
 
   "PROJECT_NAME_MISSING": "The project name has not been added.",
   "PROJECT_TYPE_MISSING": "The project type has not been added.",
