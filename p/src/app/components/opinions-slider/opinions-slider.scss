@@ -72,6 +72,8 @@
     @include dFjCaC;
 
     gap: 20px;
+
+    margin: 30px 0px 30px 0px;
     button {
       margin: 0px 20px 0px 20px;
       background-color: $darkBlue;
@@ -86,12 +88,13 @@
 
       border-radius: 1000px;
 
-      background-color: $white;
+      background-color: $darkBlue;
+      border: $white 2px solid;
       transition: all 1s ease-in-out;
 
       &.active {
         animation-name: colorfulDotAnimation;
-        background-color: red;
+        background-color: $white;
       }
     }
     .mainBottomArrowRight {
