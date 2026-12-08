@@ -87,8 +87,10 @@
       border-radius: 1000px;
 
       background-color: $white;
+      transition: all 1s ease-in-out;
 
       &.active {
+        animation-name: colorfulDotAnimation;
         background-color: red;
       }
     }
@@ -96,3 +98,5 @@
     }
   }
 }
+
+@include colorfulDotAnimation;

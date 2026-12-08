@@ -1,0 +1,25 @@
+@use './colors' as *;
+
+@mixin colorfulDotAnimation {
+  @keyframes colorfulDot {
+    0% {
+      color: $darkBlue;
+    }
+
+    25% {
+      color: $darkRed;
+    }
+
+    50% {
+      color: $black;
+    }
+
+    75% {
+      color: $purple;
+    }
+
+    100% {
+      color: $white;
+    }
+  }
+}
