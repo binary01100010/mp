@@ -1,38 +1,67 @@
-<section class="main">
+<section
+  class="main"
+  [attr.aria-label]="'ARIA_TESTIMONIALS' | translate"
+  [attr.aria-roledescription]="'ARIA_CAROUSEL' | translate"
+>
   @for (element of elements; track element; let idx = $index) {
     @if (currentIndex() === idx) {
-      <div class="mainTop">
+      <figure class="mainTop">
         <div class="mainTopLeft">
-          <blockquote class="mainTopLeftExper">{{ element.text | translate }}</blockquote>
+          <blockquote class="mainTopLeftExper">
+            {{ element.text | translate }}
+          </blockquote>
+
           <footer class="mainTopLeftBottom">
-            <div class="mainTopLeftBotttomLine"></div>
+            <div class="mainTopLeftBotttomLine" aria-hidden="true"></div>
+
             <p class="mainTopLeftBotttomNameType">
               {{ element.name }} - {{ element.typePerson | translate }}
-              <a [href]="element.gitHub" target="_blank"
-                ><img src="icons/notSpecific/github.svg" alt=""
-              /></a>
+
+              <a
+                [href]="element.gitHub"
+                target="_blank"
+                [attr.aria-label]="'ARIA_GITHUB_PROFILE' | translate: { name: element.name }"
+              >
+                <img src="icons/notSpecific/github.svg" [alt]="'ALT_GITHUB_LOGO' | translate" />
+              </a>
             </p>
           </footer>
         </div>
+
         <figcaption class="mainTopRight">
           <picture>
-            <img [src]="element.img" alt="" />
+            <img [src]="element.img" [alt]="'ALT_PORTRAIT' | translate: { name: element.name }" />
           </picture>
-          <div class="mainTopRightLine"></div>
+
+          <div class="mainTopRightLine" aria-hidden="true"></div>
         </figcaption>
-      </div>
+      </figure>
     }
   }
-  <div class="mainBottom">
-    <button class="mainBottomArrowLeft" (click)="sliderIndexLeft()">
-      <img src="icons/notSpecific/arrow/arrowLeft.svg" alt="" />
+
+  <div class="mainBottom" role="group" [attr.aria-label]="'ARIA_SLIDER_CONTROLS' | translate">
+    <button
+      class="mainBottomArrowLeft"
+      (click)="sliderIndexLeft()"
+      [attr.aria-label]="'ARIA_PREVIOUS_TESTIMONIAL' | translate"
+    >
+      <img src="icons/notSpecific/arrow/arrowLeft.svg" [alt]="'ALT_LEFT_ARROW' | translate" />
     </button>
+
     @for (element of elements; track element; let idx = $index) {
-      <span class="mainBottomCurrentCircle" [class.active]="currentIndex() === idx"></span>
+      <span
+        class="mainBottomCurrentCircle"
+        [class.active]="currentIndex() === idx"
+        aria-hidden="true"
+      ></span>
     }
 
-    <button class="mainBottomArrowRight" (click)="sliderIndexRight()">
-      <img src="icons/notSpecific/arrow/arrowRight.svg" alt="" />
+    <button
+      class="mainBottomArrowRight"
+      (click)="sliderIndexRight()"
+      [attr.aria-label]="'ARIA_NEXT_TESTIMONIAL' | translate"
+    >
+      <img src="icons/notSpecific/arrow/arrowRight.svg" [alt]="'ALT_RIGHT_ARROW' | translate" />
     </button>
   </div>
 </section>
