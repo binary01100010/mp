@@ -9,6 +9,7 @@ import { AboutMe } from './components/about-me/about-me';
 import { MySkills } from './components/my-skills/my-skills';
 import { PortfolioC } from './components/portfolio-c/portfolio-c';
 import { OpinionsSlider } from './components/opinions-slider/opinions-slider';
+import { FormMail } from './components/form-mail/form-mail';
 
 @Component({
   selector: 'app-root',
@@ -22,6 +23,7 @@ import { OpinionsSlider } from './components/opinions-slider/opinions-slider';
     MySkills,
     PortfolioC,
     OpinionsSlider,
+    FormMail,
   ],
   templateUrl: './app.html',
   styleUrl: './app.scss',
