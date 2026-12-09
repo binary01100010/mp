@@ -1,5 +1,5 @@
-import { Component } from '@angular/core';
-import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { Component, inject } from '@angular/core';
+import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 
 @Component({
   selector: 'app-form-mail',
@@ -8,31 +8,18 @@ import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
   styleUrl: './form-mail.scss',
 })
 export class FormMail {
-  constructor() {
-    // this.updateProfile();
-    console.log(this.profileForm.value);
-  }
-  // form = new FormGroup({
-  //   name: new FormControl(''),
-  //   email: new FormControl(''),
-  //   message: new FormControl(''),
-  // });
+  constructor() {}
 
-  profileForm = new FormGroup({
-    firstname: new FormControl(''),
-    address: new FormGroup({
-      street: new FormControl(''),
+  private formBuilder = inject(FormBuilder);
+
+  profileForm = this.formBuilder.group({
+    firstName: ['', Validators.required],
+    lastName: [''],
+    address: this.formBuilder.group({
+      street: [''],
+      city: [''],
+      state: [''],
+      zip: [''],
     }),
   });
-
-  updateProfile() {
-    this.profileForm.patchValue({
-      firstname: 'Nancy',
-      address: {
-        street: '123 Drew Street',
-      },
-    });
-
-    console.log(this.profileForm.value);
-  }
 }
