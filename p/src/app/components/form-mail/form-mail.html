@@ -1,1 +1,25 @@
-<p>form-mail works!</p>
+<section class="main" aria-describedby="mailRequest">
+  <header class="header">
+    <span aria-hidden="true" class="headerLine"></span>
+    <h2 id="mailRequest"></h2>
+  </header>
+  <article class="bottom">
+    <div class="bottomLeft">
+      <h3 class="bottomLeftTitle"></h3>
+      <div class="bottomLeftContnent">
+        <p class="bottomLeftTextOne"></p>
+        <p class="bottomLeftTextTwo"></p>
+      </div>
+      <div class="bottomRight">
+        <!-- <form [formGroup]="form">
+          <input type="text" formControlName="name" />
+          <input type="text" formControlName="email" />
+          <input type="text" formControlName="message" />
+        </form> -->
+      </div>
+    </div>
+    <div class="bottomRight"></div>
+  </article>
+</section>
+
+<button type="button" (click)="updateProfile()">Update Profile</button>
