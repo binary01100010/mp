@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
-import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { HttpClient } from '@angular/common/http';
+import { FormGroup, FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 
 @Component({
   selector: 'app-form-mail',
@@ -8,18 +9,36 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
   styleUrl: './form-mail.scss',
 })
 export class FormMail {
-  constructor() {}
+  private http = inject(HttpClient);
 
-  private formBuilder = inject(FormBuilder);
+  savedForm: {} = {};
 
-  profileForm = this.formBuilder.group({
-    firstName: ['', Validators.required],
-    lastName: [''],
-    address: this.formBuilder.group({
-      street: [''],
-      city: [''],
-      state: [''],
-      zip: [''],
-    }),
+  form = new FormGroup({
+    name: new FormControl<string>('', [Validators.required, Validators.minLength(2)]),
+
+    email: new FormControl<string>('', [Validators.required, Validators.email]),
+
+    message: new FormControl<string>('', [Validators.required, Validators.minLength(2)]),
   });
+
+  updateForm() {
+    if (this.form.invalid) {
+      return;
+    }
+
+    this.savedForm = this.form.getRawValue();
+
+    this.http.post<{ success: boolean }>('/api/contact.php', this.savedForm).subscribe({
+      next: (response) => {
+        if (response.success) {
+          console.log('E-Mail gesendet');
+          this.form.reset();
+        }
+      },
+
+      error: (error) => {
+        console.error('Fehler beim Senden', error);
+      },
+    });
+  }
 }

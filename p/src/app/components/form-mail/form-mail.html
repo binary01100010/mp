@@ -11,14 +11,17 @@
         <p class="bottomLeftTextTwo"></p>
       </div>
       <div class="bottomRight">
-        <!-- <form [formGroup]="form">
+        <form [formGroup]="form" (ngSubmit)="updateForm()">
           <input type="text" formControlName="name" />
-          <input type="text" formControlName="email" />
-          <input type="text" formControlName="message" />
-        </form> -->
+
+          <input type="email" formControlName="email" />
+
+          <textarea formControlName="message"></textarea>
+
+          <button type="submit" [disabled]="form.invalid">Press here</button>
+        </form>
       </div>
     </div>
     <div class="bottomRight"></div>
   </article>
 </section>
-<p>Form Status: {{ profileForm.status }}</p>
