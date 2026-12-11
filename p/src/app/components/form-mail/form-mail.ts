@@ -22,23 +22,21 @@ export class FormMail {
   });
 
   updateForm() {
-    if (this.form.invalid) {
-      return;
+    if (this.form.valid) {
+      this.savedForm = this.form.getRawValue();
+
+      this.http.post<{ success: boolean }>('/api/contact.php', this.savedForm).subscribe({
+        next: (response) => {
+          if (response.success) {
+            console.log('E-Mail gesendet');
+            this.form.reset();
+          }
+        },
+
+        error: (error) => {
+          console.error('Fehler beim Senden', error);
+        },
+      });
     }
-
-    this.savedForm = this.form.getRawValue();
-
-    this.http.post<{ success: boolean }>('/api/contact.php', this.savedForm).subscribe({
-      next: (response) => {
-        if (response.success) {
-          console.log('E-Mail gesendet');
-          this.form.reset();
-        }
-      },
-
-      error: (error) => {
-        console.error('Fehler beim Senden', error);
-      },
-    });
   }
 }

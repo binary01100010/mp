@@ -1,6 +1,95 @@
-* {
-  color: white;
-  input {
-    color: black;
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+
+  .formField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    label {
+      color: white;
+      font-size: 16px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 15px 20px;
+
+      background-color: transparent;
+      color: white;
+
+      border: 1px solid #9747ff;
+      border-radius: 10px;
+
+      font-size: 16px;
+      font-family: inherit;
+      outline: none;
+
+      transition: border-color 0.2s ease;
+
+      &::placeholder {
+        color: #a0a0a0;
+      }
+
+      &:focus {
+        border-color: #70e61c;
+      }
+
+      &.ng-invalid.ng-touched {
+        border-color: #ff4747;
+      }
+
+      &.ng-valid.ng-touched {
+        border-color: #70e61c;
+      }
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .error {
+      color: #ff4747;
+      font-size: 13px;
+    }
+
+    .characterCounter {
+      align-self: flex-end;
+      color: #a0a0a0;
+      font-size: 12px;
+    }
+  }
+
+  button {
+    align-self: center;
+    padding: 15px 30px;
+
+    background-color: #70e61c;
+    color: #141d2f;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+
+    &:hover:not(:disabled) {
+      background-color: #9747ff;
+      color: white;
+    }
+
+    &:disabled {
+      background-color: #777777;
+      color: white;
+      cursor: not-allowed;
+    }
   }
 }

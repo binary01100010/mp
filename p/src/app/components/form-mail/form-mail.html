@@ -12,13 +12,66 @@
       </div>
       <div class="bottomRight">
         <form [formGroup]="form" (ngSubmit)="updateForm()">
-          <input type="text" formControlName="name" />
+          <div class="formField">
+            <label for="name">Dein Name</label>
 
-          <input type="email" formControlName="email" />
+            <input
+              id="name"
+              type="text"
+              formControlName="name"
+              placeholder="Max Mustermann"
+              autocomplete="name"
+              minlength="2"
+              maxlength="100"
+              required
+            />
 
-          <textarea formControlName="message"></textarea>
+            @if (form.controls.name.invalid && form.controls.name.touched) {
+              <span class="error"> Bitte gib deinen Namen ein. </span>
+            }
+          </div>
 
-          <button type="submit" [disabled]="form.invalid">Press here</button>
+          <div class="formField">
+            <label for="email">Deine E-Mail</label>
+
+            <input
+              id="email"
+              type="email"
+              formControlName="email"
+              placeholder="max@example.de"
+              autocomplete="email"
+              maxlength="254"
+              required
+            />
+
+            @if (form.controls.email.invalid && form.controls.email.touched) {
+              <span class="error"> Bitte gib eine gültige E-Mail-Adresse ein. </span>
+            }
+          </div>
+
+          <div class="formField">
+            <label for="message">Deine Nachricht</label>
+
+            <textarea
+              id="message"
+              formControlName="message"
+              placeholder="Wie kann ich dir helfen?"
+              minlength="2"
+              maxlength="2000"
+              rows="6"
+              required
+            ></textarea>
+
+            <span class="characterCounter">
+              {{ form.controls.message.value?.length || 0 }} / 2000
+            </span>
+
+            @if (form.controls.message.invalid && form.controls.message.touched) {
+              <span class="error"> Bitte gib eine Nachricht ein. </span>
+            }
+          </div>
+
+          <button type="submit" [disabled]="!form.valid">Nachricht senden</button>
         </form>
       </div>
     </div>
