@@ -9,6 +9,8 @@ import { FormGroup, FormControl, ReactiveFormsModule, Validators } from '@angula
   styleUrl: './form-mail.scss',
 })
 export class FormMail {
+  // HttpClient ist ein Angular-Service, der es ermöglicht, HTTP-Anfragen an einen Server oder eine API zu senden und Antworten zu empfangen.
+  // HttpClient kann auch Dateien innerhalb deines Angular-Projekts abrufen, sofern diese über den Webserver erreichbar sind.
   private http = inject(HttpClient);
 
   savedForm: {} = {};
@@ -21,12 +23,34 @@ export class FormMail {
     message: new FormControl<string>('', [Validators.required, Validators.minLength(2)]),
   });
 
+  // Innerhalb der Funktion updateForm() werden die Formulardaten an die PHP-Datei auf dem
+  // Server gesendet und anschließend wird die Antwort des Servers verarbeitet.
   updateForm() {
     if (this.form.valid) {
       this.savedForm = this.form.getRawValue();
 
+      // post() ist dafür gedacht, eine HTTP-Anfrage an einen Server zu senden, um ihm Daten zur Verarbeitung oder Speicherung zu übermitteln.
+      // Es wird ein Objekt vom Server erwartet, das eine Eigenschaft namens success mit dem Datentyp boolean enthält.
       this.http.post<{ success: boolean }>('/api/contact.php', this.savedForm).subscribe({
+        // '/api/contact.php' – die Zieladresse, an die die HTTP-Anfrage gesendet wird.
+        // this.savedForm – die Daten, die im Anfragekörper (Request Body) an den Server übermittelt werden.
+        // this.savedForm enthält die Daten, die im Request Body (Anfragekörper) der HTTP-POST-Anfrage an den Server gesendet werden.
+
+        // du kannst bei einer HTTP-Anfrage subscribe() durch async/await ersetzen, allerdings musst du dafür das Observable mit
+        // firstValueFrom() in ein Promise umwandeln.
+
+        // subscribe() ist ähnlich wie async/await, da beide zur asynchronen Verarbeitung von Daten verwendet werden.
+
+        // subscribe() wartet auf die Antwort des Servers und führt die entsprechende Callback-Funktion aus, sobald die Antwort empfangen wird.
+        // 1. Damit die HTTP-POST-Anfrage tatsächlich an den PHP-Server gesendet wird.
+        // Damit wir die Antwort des Servers empfangen und entsprechend darauf reagieren können.
+
+        // next kannst du nicht umbenennen, da es eine von RxJS vordefinierte Eigenschaft ist.
+        // RxJS ruft die Funktion next auf und übergibt ihr die empfangenen Daten als Argument.
+
+        // response kommt vom Server
         next: (response) => {
+          // Durch post<{ success: boolean }>() erwartet TypeScript vom Server ein Objekt mit einer Eigenschaft namens success vom Datentyp boolean.
           if (response.success) {
             console.log('E-Mail gesendet');
             this.form.reset();
@@ -40,3 +64,5 @@ export class FormMail {
     }
   }
 }
+
+// bei deiner HTTP-Anfrage erfüllen next und error eine ähnliche Aufgabe wie try und catch bei async/await.

@@ -15,6 +15,9 @@
           <div class="formField">
             <label for="name">Dein Name</label>
 
+            <!-- `autocomplete="name"` teilt dem Browser mit, dass das Eingabefeld 
+             für den vollständigen Namen vorgesehen ist, sodass bereits gespeicherte 
+             Namensdaten automatisch vorgeschlagen oder eingefügt werden können. -->
             <input
               id="name"
               type="text"
@@ -26,6 +29,9 @@
               required
             />
 
+            <!-- invalid – gibt true zurück, wenn die Eingabe gegen mindestens 
+             eine Validierungsregel verstößt. -->
+            <!-- - touched – gibt true zurück, sobald der Benutzer das Eingabefeld fokussiert und anschließend verlassen hat. -->
             @if (form.controls.name.invalid && form.controls.name.touched) {
               <span class="error"> Bitte gib deinen Namen ein. </span>
             }
