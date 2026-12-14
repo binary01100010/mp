@@ -37,18 +37,31 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     // Dieser Code überprüft, ob die HTTP-Anfrage vom Client mit der Methode `POST` gesendet wurde, und falls nicht, sendet er eine Fehlerantwort an den Client zurück und beendet die Ausführung des PHP-Skripts.
 }
 
+// file_get_contents() ist eine vordefinierte PHP-Funktion, die den Inhalt einer Datei oder 
+// eines Datenstroms (Stream) liest und als String zurückgibt.
 $data = json_decode(
+    // Ein Datenstrom (Stream) ist eine Folge von Daten, die von einer Quelle zu einem Empfänger übertragen und ausgelesen werden kann.
+
+    // php://input ist ein vordefinierter Datenstrom von PHP, der automatisch von PHP zur Verfügung gestellt wird.
     file_get_contents('php://input'),
+
+    // Der zweite Parameter von `json_decode()` bestimmt, ob JSON-Objekte in assoziative PHP-Arrays (`true`) oder in PHP-Objekte (`false` oder nicht angegeben) umgewandelt werden.
+    // **Hinweis:** `undefined` gibt es in PHP nicht; der Parameter kann einfach weggelassen werden.
     true
 );
 
+
+// Die Werte werden aus dem PHP-Array `$data` ausgelesen, mit `trim()` bereinigt und in den jeweiligen Variablen gespeichert, wobei `?? ''` einen leeren String zurückgibt, wenn 
+// der jeweilige Key nicht vorhanden ist oder den Wert `null` enthält.
 $name = trim($data['name'] ?? '');
 $email = trim($data['email'] ?? '');
 $message = trim($data['message'] ?? '');
 
+// Wenn ein true stattfindet, dann wird ein Fehlercode ausgeführt.
 if (
     empty($name) ||
     empty($message) ||
+    // die Validierung wird durch die PHP-Funktion filter_var() durchgeführt.
     !filter_var($email, FILTER_VALIDATE_EMAIL)
 ) {
     http_response_code(400);
@@ -56,21 +69,36 @@ if (
     exit;
 }
 
+// Variable
 $recipient = 'za.gr@web.de';
 
+// Variable
 $subject = 'Neue Portfolio-Nachricht';
 
+// Variable
+// \n danach ist Zeilenumbruch
 $body =
     "Name: $name\n" .
     "E-Mail: $email\n\n" .
     "Nachricht:\n$message";
 
 $headers = [
-    'From' => 'portfolio@deine-domain.de',
+    // From ist key
+    // => Ordnet dem Schlüssel einen Wert zu
+    // portfolio@deine-domain.de ist ein 
+    // Platzhalter, den du durch deine tatsächliche 
+    // Absender-E-Mail-Adresse ersetzen musst.
+    // From meine email-adresse
+    'From' => $recipient,
+    // Reply-To	E-Mail-Adresse des Besuchers
     'Reply-To' => $email,
+    // Den Value 'text/plain; charset=UTF-8' benötigt 
+    // man, damit das E-Mail-Programm weiß, wie es die 
+    // empfangene Nachricht interpretieren und darstellen soll.
     'Content-Type' => 'text/plain; charset=UTF-8'
 ];
 
+// mail() ist eine vordefinierte PHP-Funktion zum Versenden von E-Mails.
 $success = mail(
     $recipient,
     $subject,
@@ -78,10 +106,20 @@ $success = mail(
     $headers
 );
 
+// Wenn die E-Mail nicht zum Versand angenommen wurde, wird der HTTP-Fehlercode 
+// 500 (Internal Server Error) gesetzt.
+// Die PHP-Funktion mail() gibt einen booleschen Rückgabewert (true oder false) zurück, 
+// wobei bei false der HTTP-Fehlercode 500 gesetzt wird.
 if (!$success) {
     http_response_code(500);
 }
 
+// json_encode() wandelt das assoziative PHP-Array in einen JSON-String um, und echo gibt ihn 
+// als HTTP-Antwort an Angular zurück.
 echo json_encode([
     'success' => $success
 ]);
+
+// Die von Angular über eine HTTP-POST-Anfrage gesendeten Daten werden von PHP automatisch über 
+// den Datenstrom `php://input` bereitgestellt, mit `file_get_contents()` ausgelesen und anschließend 
+// mit `json_decode()` zur weiteren Verarbeitung in ein PHP-Array umgewandelt.
