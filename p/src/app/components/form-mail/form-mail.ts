@@ -26,11 +26,17 @@ export class FormMail {
   // Innerhalb der Funktion updateForm() werden die Formulardaten an die PHP-Datei auf dem
   // Server gesendet und anschließend wird die Antwort des Servers verarbeitet.
   updateForm() {
+    // Wenn alle FormControl im FormGroup true sind, dann valid.
     if (this.form.valid) {
       this.savedForm = this.form.getRawValue();
+      console.log(this.savedForm);
 
       // post() ist dafür gedacht, eine HTTP-Anfrage an einen Server zu senden, um ihm Daten zur Verarbeitung oder Speicherung zu übermitteln.
       // Es wird ein Objekt vom Server erwartet, das eine Eigenschaft namens success mit dem Datentyp boolean enthält.
+      // success ist ein key
+      // success ist also keine Fehlermeldung, sondern ein Key, dessen boolescher Wert angibt, ob der Vorgang erfolgreich war.
+      // success wird in php definiert und in ts typisiert
+      // Der Key muss in PHP und TypeScript denselben Namen haben (inklusive Groß- und Kleinschreibung), damit Angular auf den erwarteten Wert zugreifen kann.
       this.http.post<{ success: boolean }>('/api/contact.php', this.savedForm).subscribe({
         // '/api/contact.php' – die Zieladresse, an die die HTTP-Anfrage gesendet wird.
         // this.savedForm – die Daten, die im Anfragekörper (Request Body) an den Server übermittelt werden.
@@ -49,6 +55,7 @@ export class FormMail {
         // RxJS ruft die Funktion next auf und übergibt ihr die empfangenen Daten als Argument.
 
         // response kommt vom Server
+        // response wird nicht an PHP gesendet, sondern enthält die von PHP zurückgesendete Antwort.
         next: (response) => {
           // Durch post<{ success: boolean }>() erwartet TypeScript vom Server ein Objekt mit einer Eigenschaft namens success vom Datentyp boolean.
           if (response.success) {
