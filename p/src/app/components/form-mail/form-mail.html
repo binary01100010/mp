@@ -1,14 +1,17 @@
 <section class="main" aria-describedby="mailRequest">
   <header class="header">
     <span aria-hidden="true" class="headerLine"></span>
-    <h2 id="mailRequest"></h2>
+    <h2 id="mailRequest">{{ 'CONTACT' | translate }}</h2>
   </header>
   <article class="bottom">
     <div class="bottomLeft">
-      <h3 class="bottomLeftTitle"></h3>
+      <h3 class="bottomLeftTitle">{{ 'TITLE_CONTACT' | translate }}</h3>
       <div class="bottomLeftContnent">
-        <p class="bottomLeftTextOne"></p>
-        <p class="bottomLeftTextTwo"></p>
+        <p class="bottomLeftTextOne">{{ 'CONTACT_CONTACT_ONE' | translate }}</p>
+        <p class="bottomLeftTextTwo">
+          {{ 'CONTACT_CONTACT_ONE' | translate
+          }}<span>{{ 'CONTACT_CONTACT_TWO' | translate }}</span>
+        </p>
       </div>
       <div class="bottomRight">
         <form [formGroup]="form" (ngSubmit)="updateForm()">

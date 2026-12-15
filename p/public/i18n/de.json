@@ -61,5 +61,10 @@
   "ALT_GITHUB_LOGO": "GitHub-Logo",
   "ALT_PORTRAIT": "Porträt von {{name}}",
   "ALT_LEFT_ARROW": "Pfeil nach links",
-  "ALT_RIGHT_ARROW": "Pfeil nach rechts"
+  "ALT_RIGHT_ARROW": "Pfeil nach rechts",
+
+  "INFO_CONTACT": "Sie suchen einen motivierten Frontend-Entwickler? Ich bin offen für neue Möglichkeiten, bei denen ich meine Kenntnisse in Angular und TypeScript einbringen, innovative Lösungen entwickeln und mich beruflich weiterentwickeln kann. Kontaktieren Sie mich gerne – ich freue mich darauf, Ihre Projekte zu unterstützen und gemeinsam einen Mehrwert zu schaffen.",
+  "TITLE_CONTACT": "Haben Sie ein Problem, das gelöst werden muss?",
+  "CONTACT_CONTACT_ONE": "Benötigen Sie einen Entwickler?",
+  "CONTACT_CONTACT_TWO": "Contact me!"
 }
