@@ -112,7 +112,7 @@ $body =
     // Die Variable `$headers` liefert dem E-Mail-Anbieter (z. B. web.de) zusätzliche 
     // Informationen zur E-Mail, wobei `From` die Absenderadresse und `Reply-To` die E-Mail-Adresse des Besuchers festlegt, damit der Portfolio-Betreiber beim Klick auf „Antworten“ direkt dem Besucher antworten kann.
 
-    // $headers ist ein assoziatives PHP-Array, das Zusatzinformationen zur E-Mail enthält, die web.de zur Darstellung der Nachricht und zur Bestimmung der Antwortadresse verwendet.
+    // $headers ist ein assoziatives PHP-Array, das Zusatzinformationen zur E-Mail enthält, die web.de zur Darstellung der Nachricht und zur Bestimmung der Antwortadresse verwendet.er
 $headers = [
     // From ist key
     // => Ordnet dem Schlüssel einen Wert zu
