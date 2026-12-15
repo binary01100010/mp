@@ -66,5 +66,17 @@
   "INFO_CONTACT": "Sie suchen einen motivierten Frontend-Entwickler? Ich bin offen für neue Möglichkeiten, bei denen ich meine Kenntnisse in Angular und TypeScript einbringen, innovative Lösungen entwickeln und mich beruflich weiterentwickeln kann. Kontaktieren Sie mich gerne – ich freue mich darauf, Ihre Projekte zu unterstützen und gemeinsam einen Mehrwert zu schaffen.",
   "TITLE_CONTACT": "Haben Sie ein Problem, das gelöst werden muss?",
   "CONTACT_CONTACT_ONE": "Benötigen Sie einen Entwickler?",
-  "CONTACT_CONTACT_TWO": "Contact me!"
+  "CONTACT_CONTACT_TWO": "Contact me!",
+
+  "NAME_VALUE": "Max Mustermann",
+  "YOUR_NAME": "Dein Name",
+  "YOUR_MAIL": "Deine E-Mail",
+  "YOUR_MESSAGE": "Deine Nachricht",
+  "EMAIL_EXAMPLE": "max@example.de",
+  "HELP_EXAMPLE": "Wie kann ich dir helfen?",
+  "SEND_MESSAGE": "Nachricht senden",
+
+  "ERROR_NAME": "Bitte gib deinen Namen ein.",
+  "ERROR_MAIL": "Bitte gib deine E-Mail-Adresse ein.",
+  "ERROR_MESSAGE": "Bitte gib deine Nachricht ein. Eingabe von min. 2 Zeichen."
 }

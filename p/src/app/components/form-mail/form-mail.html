@@ -16,7 +16,7 @@
       <div class="bottomRight">
         <form [formGroup]="form" (ngSubmit)="updateForm()">
           <div class="formField">
-            <label for="name">Dein Name</label>
+            <label for="name">{{ 'YOUR_NAME' | translate }}</label>
 
             <!-- `autocomplete="name"` teilt dem Browser mit, dass das Eingabefeld 
              für den vollständigen Namen vorgesehen ist, sodass bereits gespeicherte 
@@ -25,7 +25,7 @@
               id="name"
               type="text"
               formControlName="name"
-              placeholder="Max Mustermann"
+              placeholder="{{ 'NAME_VALUE' | translate }}"
               autocomplete="name"
               minlength="2"
               maxlength="100"
@@ -36,35 +36,35 @@
              eine Validierungsregel verstößt. -->
             <!-- - touched – gibt true zurück, sobald der Benutzer das Eingabefeld fokussiert und anschließend verlassen hat. -->
             @if (form.controls.name.invalid && form.controls.name.touched) {
-              <span class="error"> Bitte gib deinen Namen ein. </span>
+              <span class="error"> {{ 'ERROR_NAME' | translate }} </span>
             }
           </div>
 
           <div class="formField">
-            <label for="email">Deine E-Mail</label>
+            <label for="email">{{ 'YOUR_MAIL' | translate }}</label>
 
             <input
               id="email"
               type="email"
               formControlName="email"
-              placeholder="max@example.de"
+              placeholder="{{ 'EMAIL_EXAMPLE' | translate }}"
               autocomplete="email"
               maxlength="254"
               required
             />
 
             @if (form.controls.email.invalid && form.controls.email.touched) {
-              <span class="error"> Bitte gib eine gültige E-Mail-Adresse ein. </span>
+              <span class="error"> {{ 'ERROR_MAIL' | translate }} </span>
             }
           </div>
 
           <div class="formField">
-            <label for="message">Deine Nachricht</label>
+            <label for="message">{{ 'YOUR_MESSAGE' | translate }}</label>
 
             <textarea
               id="message"
               formControlName="message"
-              placeholder="Wie kann ich dir helfen?"
+              placeholder="{{ 'HELP_EXAMPLE' | translate }}"
               minlength="2"
               maxlength="2000"
               rows="6"
@@ -76,11 +76,13 @@
             </span>
 
             @if (form.controls.message.invalid && form.controls.message.touched) {
-              <span class="error"> Bitte gib eine Nachricht ein. </span>
+              <span class="error">{{ 'ERROR_MESSAGE' | translate }} </span>
             }
           </div>
 
-          <button type="submit" [disabled]="!form.valid">Nachricht senden</button>
+          <button type="submit" [disabled]="!form.valid">
+            {{ 'SEND_MESSAGE' | translate }}
+          </button>
         </form>
       </div>
     </div>

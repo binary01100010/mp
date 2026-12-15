@@ -66,5 +66,17 @@
   "INFO_CONTACT": "Are you looking for a motivated Frontend Developer? I am interested in new opportunities where I can contribute my skills in Angular and TypeScript, develop innovative solutions, and grow professionally. Feel free to contact me – I look forward to contributing to your projects and creating real value together.",
   "TITLE_CONTACT": "Got a problem to solve?",
   "CONTACT_CONTACT_ONE": "Do You need a developer?",
-  "CONTACT_CONTACT_TWO": "Contact me!"
+  "CONTACT_CONTACT_TWO": "Contact me!",
+
+  "NAME_VALUE": "John king",
+  "YOUR_NAME": "Your Name",
+  "YOUR_MAIL": "Your email",
+  "YOUR_MESSAGE": "Your message",
+  "EMAIL_EXAMPLE": "john@example.com",
+  "HELP_EXAMPLE": "How can I help you?",
+  "SEND_MESSAGE": "Send message",
+
+  "ERROR_NAME": "Enter your name.",
+  "ERROR_MAIL": "Enter your email.",
+  "ERRPR_MESSAGE": "Enter your message. At least 2 symbols."
 }
