@@ -1,0 +1,9 @@
+@use '../colors' as color;
+@use '../size' as size;
+
+@mixin basicLine {
+  width: size.$bigScreenLineWidth;
+  height: 4px;
+  background-color: color.$purple;
+  border-radius: 100px;
+}

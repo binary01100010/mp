@@ -3,6 +3,8 @@
 .main {
   @include dFjCaCfCO;
 
+  padding-bottom: $bigScreenPaddingBottomGap;
+
   color: $white;
 
   .mainTop {

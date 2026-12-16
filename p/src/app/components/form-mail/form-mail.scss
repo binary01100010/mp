@@ -1,3 +1,61 @@
+@use '../../styles/index' as *;
+
+.main {
+  @include dFjCaCfCO;
+
+  gap: $bigScreenGapTitle;
+
+  color: $white;
+
+  .header {
+    @include dFjSTaC;
+
+    width: 100%;
+    gap: $bigScreenGapTitle;
+
+    .headerLine {
+      @include basicLine;
+    }
+
+    #mailRequest {
+      font-size: $basicTitleTwo;
+      font-weight: $bigScreenFontWeight;
+    }
+  }
+
+  .bottom {
+    @include dFjS;
+
+    padding: 0px $bigScreenPaddingSide $bigScreenPaddingBottomGap $bigScreenPaddingSide;
+    width: 100%;
+
+    .bottomLeft {
+      @include dFjSaSfC;
+
+      width: 100%;
+
+      gap: 24px;
+
+      .bottomLeftTitle {
+        font-size: $basicTitleThree;
+        font-weight: $bigScreenFontWeight;
+      }
+      .bottomLeftContnent {
+        @include dFjSaSfC;
+
+        gap: 16px;
+
+        span {
+          font-weight: $bigScreenFontWeight;
+        }
+      }
+    }
+
+    .bottomRight {
+      width: 100%;
+    }
+  }
+}
 form {
   display: flex;
   flex-direction: column;
