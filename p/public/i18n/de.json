@@ -7,7 +7,7 @@
   "CONTACT": "Kontakt",
   "IM": "Ich bin",
   "LETS_TALK": "Lass uns reden",
-  "SCROLL_DOWN": "Nach unten scrollen",
+  "SCROLL_DOWN": "Unten scrollen",
 
   "TEXT_ONE": "Meine Begeisterung für die Softwareentwicklung liegt in der Verbindung von Kreativität, logischem Denken und technischen Möglichkeiten. Besonders motiviert mich die Entwicklung moderner, benutzerfreundlicher und funktionaler Webanwendungen.",
   "TEXT_TWO": "Ich bin offen für flexible Arbeitsmodelle, neue Arbeitsumgebungen und die Zusammenarbeit in unterschiedlichen Teams.",
@@ -78,5 +78,8 @@
 
   "ERROR_NAME": "Bitte gib deinen Namen ein.",
   "ERROR_MAIL": "Bitte gib deine E-Mail-Adresse ein.",
-  "ERROR_MESSAGE": "Bitte gib deine Nachricht ein. Eingabe von min. 2 Zeichen."
+  "ERROR_MESSAGE": "Bitte gib deine Nachricht ein. Eingabe von min. 2 Zeichen.",
+
+  "PRIVACY_INFO": "Ich habe die Datenschutzerklärung gelesen und stimme der darin beschriebenen Verarbeitung meiner Daten zu.",
+  "PRIVACY_POLICY": "Hier Datenschutzerklärung"
 }

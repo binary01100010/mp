@@ -34,6 +34,7 @@
 
       width: 100%;
 
+      padding-right: 100px;
       gap: 24px;
 
       .bottomLeftTitle {
@@ -121,6 +122,70 @@ form {
       align-self: flex-end;
       color: #a0a0a0;
       font-size: 12px;
+    }
+  }
+
+  .privacyArea {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+
+    .privacyAreaAgreement {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      input[type='checkbox'] {
+        appearance: none;
+        -webkit-appearance: none;
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        font-size: 2rem;
+        padding: 0.1rem;
+        border: 0.25rem solid green;
+        border-radius: 0.5rem;
+      }
+
+      input[type='checkbox']::before {
+        content: '';
+        width: 1rem;
+        height: 1rem;
+        clip-path: polygon(
+          20% 0%,
+          0% 20%,
+          30% 50%,
+          0% 80%,
+          20% 100%,
+          50% 70%,
+          80% 100%,
+          100% 80%,
+          70% 50%,
+          100% 20%,
+          80% 0%,
+          50% 30%
+        );
+        transform: scale(0);
+        background-color: green;
+      }
+
+      input[type='checkbox']:checked::before {
+        transform: scale(1);
+      }
+
+      input[type='checkbox']:checked::before {
+        transform: scale(1);
+      }
+
+      input[type='checkbox']:hover {
+        color: black;
+      }
+    }
+
+    .privacyAreaDialog {
+      font-weight: 700;
     }
   }
 

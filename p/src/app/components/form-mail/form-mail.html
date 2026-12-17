@@ -81,6 +81,14 @@
           }
         </div>
 
+        <div class="privacyArea">
+          <div class="privacyAreaAgreement">
+            <input type="checkbox" />
+            <p class="privacyAreaInfo">{{ 'PRIVACY_INFO' | translate }}</p>
+          </div>
+          <a class="privacyAreaDialog">{{ 'PRIVACY_POLICY' | translate }}</a>
+        </div>
+
         <button type="submit" [disabled]="!form.valid">
           {{ 'SEND_MESSAGE' | translate }}
         </button>
