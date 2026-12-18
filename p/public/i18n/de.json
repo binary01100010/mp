@@ -80,6 +80,5 @@
   "ERROR_MAIL": "Bitte gib deine E-Mail-Adresse ein.",
   "ERROR_MESSAGE": "Bitte gib deine Nachricht ein. Eingabe von min. 2 Zeichen.",
 
-  "PRIVACY_INFO": "Ich habe die Datenschutzerklärung gelesen und stimme der darin beschriebenen Verarbeitung meiner Daten zu.",
-  "PRIVACY_POLICY": "Hier Datenschutzerklärung"
+  "PRIVACY_INFO": "Ich habe die <span class='privacy-link'>Datenschutzerklärung</span> gelesen und stimme der Verarbeitung meiner Daten zu."
 }

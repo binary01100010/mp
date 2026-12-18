@@ -10,7 +10,7 @@
         <p class="bottomLeftTextOne">{{ 'TITLE_CONTACT' | translate }}</p>
         <p class="bottomLeftTextTwo">
           {{ 'CONTACT_CONTACT_ONE' | translate }}
-          <span>{{ 'CONTACT_CONTACT_TWO' | translate }}</span>
+          <span>{{ 'CONTACT_CONTACT_TWO' | translate }}</span>LKKK
         </p>
       </div>
     </div>
@@ -84,9 +84,10 @@
         <div class="privacyArea">
           <div class="privacyAreaAgreement">
             <input type="checkbox" />
-            <p class="privacyAreaInfo">{{ 'PRIVACY_INFO' | translate }}</p>
+            <div class="privacyContent">
+              <p [innerHTML]="'PRIVACY_INFO' | translate" (click)="openPrivacy($event)"></p>
+            </div>
           </div>
-          <a class="privacyAreaDialog">{{ 'PRIVACY_POLICY' | translate }}</a>
         </div>
 
         <button type="submit" [disabled]="!form.valid">

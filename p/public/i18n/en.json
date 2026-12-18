@@ -79,6 +79,10 @@
   "ERROR_NAME": "Enter your name.",
   "ERROR_MAIL": "Enter your email.",
   "ERRPR_MESSAGE": "Enter your message. At least 2 symbols.",
-  "PRIVACY_INFO": "I've read the privacy policy and agree to the processing of my data as outlined.",
-  "PRIVACY_POLICY": "Here privacy police"
+
+  "PRIVACY_INFO_ONE": "I have read the",
+  "PRIVACY_INFO_TWO": "privacy policy",
+  "PRIVACY_INFO_THREE": "and agree to the processing of my data as described therein.",
+
+  "PRIVACY_INFO": "Ich habe die <span class='privacy-link'>Datenschutzerklärung</span> gelesen und stimme der Verarbeitung meiner Daten zu."
 }

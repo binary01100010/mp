@@ -1,10 +1,16 @@
 <div class="body">
   <div class="mainContent">
     <app-header />
+    <p style="color: white">
+      {{ dialogPrivacyService.privacyDialog() }}
+    </p>
     @if (hm.hamburgerMenu()) {
       <app-hm-active />
     }
-    @if (!hm.hamburgerMenu()) {
+    @if (dialogPrivacyService.privacyDialog()) {
+      <app-privacy-dialog />
+    }
+    @if (!hm.hamburgerMenu() && !dialogPrivacyService.privacyDialog()) {
       <app-main-presentation />
       <app-about-me />
       <app-my-skills />
@@ -13,7 +19,7 @@
       <app-form-mail />
     }
   </div>
-  @if (!hm.hamburgerMenu()) {
+  @if (!hm.hamburgerMenu() && !dialogPrivacyService.privacyDialog()) {
     <app-footer />
   }
 </div>

@@ -10,6 +10,8 @@ import { MySkills } from './components/my-skills/my-skills';
 import { PortfolioC } from './components/portfolio-c/portfolio-c';
 import { OpinionsSlider } from './components/opinions-slider/opinions-slider';
 import { FormMail } from './components/form-mail/form-mail';
+import { PrivacyDialog } from './components/dialogs/privacy-dialog/privacy-dialog';
+import { PrivacyDialogService } from './services/dialogs/privacy-dialog';
 
 @Component({
   selector: 'app-root',
@@ -24,10 +26,12 @@ import { FormMail } from './components/form-mail/form-mail';
     PortfolioC,
     OpinionsSlider,
     FormMail,
+    PrivacyDialog,
   ],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
 export class App {
   hm = inject(Hm);
+  dialogPrivacyService = inject(PrivacyDialogService);
 }
