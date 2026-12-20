@@ -25,6 +25,8 @@ export class FormMail {
     email: new FormControl<string>('', [Validators.required, Validators.email]),
 
     message: new FormControl<string>('', [Validators.required, Validators.minLength(2)]),
+
+    agreement: new FormControl<boolean>(false, [Validators.requiredTrue]),
   });
 
   // Innerhalb der Funktion updateForm() werden die Formulardaten an die PHP-Datei auf dem

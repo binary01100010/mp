@@ -83,11 +83,14 @@
 
         <div class="privacyArea">
           <div class="privacyAreaAgreement">
-            <input type="checkbox" />
+            <input type="checkbox" formControlName="agreement" />
             <div class="privacyContent">
               <p [innerHTML]="'PRIVACY_INFO' | translate" (click)="openPrivacy($event)"></p>
             </div>
           </div>
+          @if (form.controls.agreement.invalid && form.controls.agreement.touched) {
+            <span class="error">{{ 'ERROR_MESSAGE' | translate }} </span>
+          }
         </div>
 
         <button type="submit" [disabled]="!form.valid">

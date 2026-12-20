@@ -84,5 +84,5 @@
   "PRIVACY_INFO_TWO": "privacy policy",
   "PRIVACY_INFO_THREE": "and agree to the processing of my data as described therein.",
 
-  "PRIVACY_INFO": "Ich habe die <span class='privacy-link'>Datenschutzerklärung</span> gelesen und stimme der Verarbeitung meiner Daten zu."
+  "PRIVACY_INFO": "I have read the <span class='privacy-link'>Privacy Policy</span> and consent to the processing of my data."
 }
