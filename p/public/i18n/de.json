@@ -79,6 +79,7 @@
   "ERROR_NAME": "Bitte gib deinen Namen ein.",
   "ERROR_MAIL": "Bitte gib deine E-Mail-Adresse ein.",
   "ERROR_MESSAGE": "Bitte gib deine Nachricht ein. Eingabe von min. 2 Zeichen.",
+  "ERROR_AGREEMENT": "Bitte akzeptiere die Datenschutzerklärung, um deine Nachricht zu senden.",
 
   "PRIVACY_INFO": "Ich habe die <span class='privacy-link'>Datenschutzerklärung</span> gelesen und stimme der Verarbeitung meiner Daten zu."
 }

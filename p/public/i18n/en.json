@@ -78,7 +78,8 @@
 
   "ERROR_NAME": "Enter your name.",
   "ERROR_MAIL": "Enter your email.",
-  "ERRPR_MESSAGE": "Enter your message. At least 2 symbols.",
+  "ERROR_MESSAGE": "Enter your message. At least 2 symbols.",
+  "ERROR_AGREEMENT": "Please accept the Privacy Policy to send your message.",
 
   "PRIVACY_INFO_ONE": "I have read the",
   "PRIVACY_INFO_TWO": "privacy policy",

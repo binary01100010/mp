@@ -10,7 +10,7 @@
         <p class="bottomLeftTextOne">{{ 'TITLE_CONTACT' | translate }}</p>
         <p class="bottomLeftTextTwo">
           {{ 'CONTACT_CONTACT_ONE' | translate }}
-          <span>{{ 'CONTACT_CONTACT_TWO' | translate }}</span>LKKK
+          <span>{{ 'CONTACT_CONTACT_TWO' | translate }}</span>
         </p>
       </div>
     </div>
@@ -89,11 +89,15 @@
             </div>
           </div>
           @if (form.controls.agreement.invalid && form.controls.agreement.touched) {
-            <span class="error">{{ 'ERROR_MESSAGE' | translate }} </span>
+            <span class="error">{{ 'ERROR_AGREEMENT' | translate }} </span>
           }
         </div>
-
-        <button type="submit" [disabled]="!form.valid">
+        <button
+          class="btnFunction"
+          type="submit"
+          [disabled]="!form.valid"
+          [class.active]="form.invalid && form.touched"
+        >
           {{ 'SEND_MESSAGE' | translate }}
         </button>
       </form>

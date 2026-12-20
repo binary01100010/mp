@@ -19,6 +19,8 @@ export class FormMail {
 
   savedForm: {} = {};
 
+  btnAgreement = signal(true);
+
   form = new FormGroup({
     name: new FormControl<string>('', [Validators.required, Validators.minLength(2)]),
 
@@ -90,6 +92,14 @@ export class FormMail {
       console.log('Datenschutzerklärung angeklickt');
       this.privacyDialogService.privacyDialog.set(true);
       console.log(this.privacyDialogService.privacyDialog());
+    }
+  }
+
+  btnFunction() {
+    if (!this.form.valid) {
+      this.btnAgreement.set(false);
+    } else {
+      this.btnAgreement.update((a) => !a);
     }
   }
 }
