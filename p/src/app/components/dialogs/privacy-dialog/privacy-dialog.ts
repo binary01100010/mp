@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { PrivacyDialogService } from '../../../services/dialogs/privacy-dialog';
 
 @Component({
   selector: 'app-privacy-dialog',
@@ -6,4 +7,10 @@ import { Component, signal } from '@angular/core';
   templateUrl: './privacy-dialog.html',
   styleUrl: './privacy-dialog.scss',
 })
-export class PrivacyDialog {}
+export class PrivacyDialog {
+  privacyDialogService = inject(PrivacyDialogService);
+
+  backToHome() {
+    this.privacyDialogService.privacyDialog.set(false);
+  }
+}

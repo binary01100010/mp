@@ -89,9 +89,7 @@ export class FormMail {
     // closest('span.privacy-link')	HTML-Tag mit bestimmter Klasse
     // closest('[required]')	Attribut
     if (target.closest('.privacy-link')) {
-      console.log('Datenschutzerklärung angeklickt');
       this.privacyDialogService.privacyDialog.set(true);
-      console.log(this.privacyDialogService.privacyDialog());
     }
   }
 
