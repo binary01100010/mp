@@ -126,3 +126,12 @@ nav {
     }
   }
 }
+
+// Platz für den zusätzlichen Theme-Schalter auf schmalen Desktop-Displays.
+@media (min-width: 796px) and (max-width: 1050px) {
+  nav {
+    .headerRight {
+      gap: 30px;
+    }
+  }
+}

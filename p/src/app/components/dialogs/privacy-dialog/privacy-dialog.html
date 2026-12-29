@@ -1,5 +1,8 @@
 <article class="privacy" aria-labelledby="privacy-title">
-  <p (click)="backToHome()">Kreuz</p>
+  <a class="backLink" routerLink="/" [fragment]="returnFragment">
+    <span aria-hidden="true">←</span>
+    {{ (returnFragment === 'mailRequest' ? 'BACK_TO_CONTACT' : 'BACK_TO_FOOTER') | translate }}
+  </a>
   <h1 id="privacy-title">Datenschutzerklärung</h1>
 
   <section>
@@ -278,4 +281,8 @@
   <footer>
     <p>Stand: <time datetime="2026-12">Dezember 2026</time></p>
   </footer>
+  <a class="backLink" routerLink="/" [fragment]="returnFragment">
+    <span aria-hidden="true">←</span>
+    {{ (returnFragment === 'mailRequest' ? 'BACK_TO_CONTACT' : 'BACK_TO_FOOTER') | translate }}
+  </a>
 </article>

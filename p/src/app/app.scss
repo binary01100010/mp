@@ -1,67 +1,31 @@
 @use './styles/index' as *;
 
 .body {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-direction: column;
+  @include dFjSaCfC;
+  width: 100%;
   min-height: 100vh;
 
-  .mainContent {
-    @include dFjSaCfC;
+  app-header {
     max-width: $mW;
     width: 100%;
-    min-height: 100%;
-    app-header {
-      width: 100%;
-      @include dFjC;
-    }
-
-    app-main-presentation {
-      max-width: $mW;
-      width: 100%;
-      height: 100%;
-    }
-
-    app-hm-active {
-      background-color: $grey;
-      height: 100vh;
-      width: 100%;
-    }
-
-    app-about-me {
-      background-color: $blue;
-      width: 100%;
-      height: 100%;
-    }
-
-    app-my-skills {
-      width: 100%;
-      height: 100%;
-    }
-
-    app-portfolio-c {
-      width: 100%;
-      height: 100%;
-    }
-
-    app-opinions-slider {
-      width: 100%;
-      height: 100%;
-    }
-
-    app-form-mail {
-      width: 100%;
-      height: 100%;
-    }
-
-    app-privacy-dialog {
-      width: 100%;
-      height: 100%;
-    }
+    @include dFjC;
   }
 
-  app-footer {
+  app-hm-active {
+    background-color: $grey;
+    max-width: $mW;
+    min-height: 100vh;
     width: 100%;
+  }
+
+  .routeContent {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+    &[hidden] {
+      display: none;
+    }
   }
 }

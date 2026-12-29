@@ -1,0 +1,9 @@
+# Angular: direkte Aufrufe der App-Routen auch nach dem Neuladen ermöglichen.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Vorhandene Dateien, Bilder und PHP-Endpunkte unverändert ausliefern.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^[^.]*$ index.html [L]
+</IfModule>

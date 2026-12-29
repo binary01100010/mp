@@ -1,8 +1,8 @@
 <div class="hmBody">
-  <a href="#AboutMe">{{ 'ABOUT_ME' | translate }}</a>
-  <a href="#Skills">{{ 'SKILLS' | translate }}</a>
-  <a href="#Portfolio">{{ 'PORTFOLIO' | translate }}</a>
-  <a href="#Contact">{{ 'CONTACT' | translate }}</a>
+  <a routerLink="/" fragment="aboutMe" (click)="closeMenu()">{{ 'ABOUT_ME' | translate }}</a>
+  <a routerLink="/" fragment="mySkills" (click)="closeMenu()">{{ 'SKILLS' | translate }}</a>
+  <a routerLink="/" fragment="portfolio" (click)="closeMenu()">{{ 'PORTFOLIO' | translate }}</a>
+  <a routerLink="/" fragment="mailRequest" (click)="closeMenu()">{{ 'CONTACT' | translate }}</a>
   <div class="hmBodybtns">
     <button
       class="btnDE"
@@ -18,5 +18,6 @@
     >
       {{ 'EN' | translate }}
     </button>
+    <app-theme-toggle />
   </div>
 </div>

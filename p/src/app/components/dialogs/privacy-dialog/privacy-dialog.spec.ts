@@ -1,4 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
+import { provideTranslateService } from '@ngx-translate/core';
 
 import { PrivacyDialog } from './privacy-dialog';
 
@@ -9,6 +11,7 @@ describe('PrivacyDialog', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [PrivacyDialog],
+      providers: [provideRouter([]), provideTranslateService()],
     }).compileComponents();
 
     fixture = TestBed.createComponent(PrivacyDialog);

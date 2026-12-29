@@ -2,11 +2,11 @@ import { Component, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { FormGroup, FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 import { TranslatePipe } from '@ngx-translate/core';
-import { PrivacyDialogService } from '../../services/dialogs/privacy-dialog';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-form-mail',
-  imports: [ReactiveFormsModule, TranslatePipe],
+  imports: [ReactiveFormsModule, TranslatePipe, RouterLink],
   templateUrl: './form-mail.html',
   styleUrl: './form-mail.scss',
 })
@@ -14,8 +14,6 @@ export class FormMail {
   // HttpClient ist ein Angular-Service, der es ermöglicht, HTTP-Anfragen an einen Server oder eine API zu senden und Antworten zu empfangen.
   // HttpClient kann auch Dateien innerhalb deines Angular-Projekts abrufen, sofern diese über den Webserver erreichbar sind.
   private http = inject(HttpClient);
-
-  privacyDialogService = inject(PrivacyDialogService);
 
   savedForm: {} = {};
 
@@ -78,21 +76,6 @@ export class FormMail {
       });
     }
   }
-  openPrivacy(event: MouseEvent): void {
-    // as HTMLElement ist eine Typzusicherung (Type Assertion) in TypeScript.
-    // Damit sagst du TypeScript, dass es event.target als HTML-Element behandeln soll.
-    const target = event.target as HTMLElement;
-
-    // closest('.privacy-link')	Klasse
-    // closest('#privacy')	ID
-    // closest('span')	HTML-Tag
-    // closest('span.privacy-link')	HTML-Tag mit bestimmter Klasse
-    // closest('[required]')	Attribut
-    if (target.closest('.privacy-link')) {
-      this.privacyDialogService.privacyDialog.set(true);
-    }
-  }
-
   btnFunction() {
     if (!this.form.valid) {
       this.btnAgreement.set(false);

@@ -85,5 +85,15 @@
   "PRIVACY_INFO_TWO": "privacy policy",
   "PRIVACY_INFO_THREE": "and agree to the processing of my data as described therein.",
 
-  "PRIVACY_INFO": "I have read the <span class='privacy-link'>Privacy Policy</span> and consent to the processing of my data."
+  "PRIVACY_INFO": "I have read the <span class='privacy-link'>Privacy Policy</span> and consent to the processing of my data.",
+  "LEGAL_LINKS": "Legal information",
+  "LEGAL_NOTICE": "Legal Notice",
+  "PRIVACY_POLICY": "Privacy Policy",
+  "BACK_TO_FOOTER": "Back to the footer",
+  "BACK_TO_CONTACT": "Back to the contact form",
+  "LEGAL_OPERATOR": "Website operator",
+  "LEGAL_NAME_PLACEHOLDER": "[First and last name]",
+  "LEGAL_STREET_PLACEHOLDER": "[Street and house number]",
+  "LEGAL_CITY_PLACEHOLDER": "[Postal code and city]",
+  "LEGAL_EMAIL_PLACEHOLDER": "Email: [Email address]"
 }

@@ -4,9 +4,9 @@
   </div>
   <div class="headerRight">
     <div class="headerRightA">
-      <a href="#aboutMe">{{ 'ABOUT_ME' | translate }}</a>
-      <a href="#mySkills">{{ 'SKILLS' | translate }}</a>
-      <a href="#mailRequest">{{ 'PORTFOLIO' | translate }}</a>
+      <a routerLink="/" fragment="aboutMe">{{ 'ABOUT_ME' | translate }}</a>
+      <a routerLink="/" fragment="mySkills">{{ 'SKILLS' | translate }}</a>
+      <a routerLink="/" fragment="portfolio">{{ 'PORTFOLIO' | translate }}</a>
     </div>
     <div class="headerRightLanguage">
       <button
@@ -23,6 +23,7 @@
       >
         {{ 'EN' | translate }}
       </button>
+      <app-theme-toggle />
     </div>
   </div>
   @if (hm.widthInnerActive() && !hm.crossIcon()) {

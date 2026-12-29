@@ -1,23 +1,11 @@
 <div class="body">
-  <div class="mainContent">
-    <app-header />
-    @if (hm.hamburgerMenu()) {
-      <app-hm-active />
-    }
-    @if (dialogPrivacyService.privacyDialog()) {
-      <app-privacy-dialog />
-    }
-    @if (!hm.hamburgerMenu() && !dialogPrivacyService.privacyDialog()) {
-      <app-main-presentation />
-      <app-about-me id="aboutMe" />
-      <app-my-skills id="mySkills" />
-      <app-portfolio-c id="portfolio" />
-      <app-opinions-slider />
-      <app-form-mail />
-    }
-  </div>
-  @if (!hm.hamburgerMenu() && !dialogPrivacyService.privacyDialog()) {
-    <app-footer />
+  <app-header />
+
+  @if (hm.hamburgerMenu()) {
+    <app-hm-active />
   }
+
+  <div class="routeContent" [hidden]="hm.hamburgerMenu()">
+    <router-outlet />
+  </div>
 </div>
-<router-outlet />

@@ -85,7 +85,15 @@
           <div class="privacyAreaAgreement">
             <input type="checkbox" formControlName="agreement" />
             <div class="privacyContent">
-              <p [innerHTML]="'PRIVACY_INFO' | translate" (click)="openPrivacy($event)"></p>
+              <p>
+                {{ 'PRIVACY_INFO_ONE' | translate }}
+                <a
+                  class="privacy-link"
+                  routerLink="/datenschutz"
+                  [queryParams]="{ from: 'contact' }"
+                >{{ 'PRIVACY_INFO_TWO' | translate }}</a>
+                {{ 'PRIVACY_INFO_THREE' | translate }}
+              </p>
             </div>
           </div>
           @if (form.controls.agreement.invalid && form.controls.agreement.touched) {

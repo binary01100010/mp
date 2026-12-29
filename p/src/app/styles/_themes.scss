@@ -1,0 +1,300 @@
+// Der Dunkelmodus verwendet weiterhin die bestehenden SCSS-Farben.
+// Alle zusätzlichen Farben und Regeln gelten ausschließlich im Hellmodus.
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --theme-background: #f8fafc;
+  --theme-surface: #e9eef5;
+  --theme-input: #ffffff;
+  --theme-text: #141d2f;
+  --theme-muted: #526175;
+  --theme-accent: #267c24;
+  --theme-purple: #7136b8;
+  --theme-button-text: #ffffff;
+  --theme-error: #b4232e;
+  --theme-border: #cbd5e1;
+
+  body {
+    background-color: var(--theme-background);
+    color: var(--theme-text);
+  }
+
+  // Die Farbüberschreibungen sind zentral und bewusst auf den Hellmodus
+  // beschränkt. !important überstimmt die verschachtelten, von Angular
+  // gekapselten Komponenten-Styles, ohne deren Dateien zu verändern.
+
+  app-root {
+    app-hm-active {
+      background-color: var(--theme-surface) !important;
+    }
+
+    app-about-me {
+      background-color: var(--theme-surface) !important;
+    }
+  }
+
+  app-header nav,
+  app-footer footer {
+    background-color: var(--theme-background) !important;
+  }
+
+  app-header .headerRightA a,
+  app-hm-active .hmBody a {
+    color: var(--theme-text) !important;
+  }
+
+  app-header,
+  app-hm-active {
+    .btnDE,
+    .btnEN {
+      background-color: var(--theme-background) !important;
+      border-color: var(--theme-accent) !important;
+      color: var(--theme-text) !important;
+
+      &.active {
+        background-color: var(--theme-accent) !important;
+        color: var(--theme-button-text) !important;
+      }
+    }
+  }
+
+  app-header {
+    .hamburgerMenu .hm,
+    .crossIcon .crossOne,
+    .crossIcon .crossTwo {
+      background-color: var(--theme-text) !important;
+    }
+  }
+
+  app-main-presentation {
+    .topRightInfoLeft,
+    .topRightInfoRightTop,
+    .bottomRight {
+      color: var(--theme-text) !important;
+    }
+
+    .topRightInfoRightBottom {
+      color: var(--theme-purple) !important;
+    }
+
+    .bottom {
+      background-color: var(--theme-surface) !important;
+    }
+
+    .bottomLeftLine {
+      background-color: var(--theme-purple) !important;
+    }
+  }
+
+  app-about-me {
+    main {
+      color: var(--theme-text) !important;
+    }
+
+    .right img {
+      border-color: var(--theme-accent) !important;
+    }
+
+    .imgLine {
+      background-color: var(--theme-accent) !important;
+    }
+
+    img[src^='icons/specific/aboutMe/'] {
+      filter: brightness(0.45);
+    }
+  }
+
+  app-my-skills {
+    .leftNewElements,
+    .right,
+    .leftSkills {
+      color: var(--theme-text) !important;
+    }
+
+    .rightTextTitle span,
+    .leftNewElementsTop span {
+      color: var(--theme-purple) !important;
+    }
+
+    .rightTitleLine {
+      background-color: var(--theme-purple) !important;
+    }
+  }
+
+  app-main-presentation .topRightBtn > button,
+  app-my-skills .leftNewElements > button,
+  app-my-skills .rightContent > button {
+    background-color: var(--theme-accent) !important;
+    border-color: var(--theme-accent) !important;
+    color: var(--theme-button-text) !important;
+
+    &:hover {
+      background-color: var(--theme-background) !important;
+      color: var(--theme-accent) !important;
+    }
+  }
+
+  app-portfolio-c {
+    section {
+      color: var(--theme-text) !important;
+    }
+
+    .titleLineLeft,
+    .titleLineRight {
+      background-color: var(--theme-purple) !important;
+    }
+
+    .bottomRightTitleComplete {
+      color: var(--theme-purple) !important;
+    }
+
+    .bottomRightTextTechno {
+      color: var(--theme-accent) !important;
+    }
+
+    .bottomRightBtnsTest {
+      background-color: var(--theme-purple) !important;
+      border-color: var(--theme-purple) !important;
+      color: var(--theme-button-text) !important;
+
+      &:hover {
+        background-color: transparent !important;
+        color: var(--theme-purple) !important;
+      }
+    }
+  }
+
+  app-opinions-slider {
+    .main {
+      color: var(--theme-text) !important;
+    }
+
+    .mainTopLeft {
+      border-color: var(--theme-accent) !important;
+    }
+
+    .mainTopLeftBotttomLine,
+    .mainTopRightLine {
+      background-color: var(--theme-purple) !important;
+    }
+
+    .mainTopRight picture {
+      border-color: var(--theme-purple) !important;
+    }
+
+    .mainBottom button,
+    .mainBottomCurrentCircle {
+      background-color: var(--theme-background) !important;
+    }
+
+    .mainBottomCurrentCircle {
+      border-color: var(--theme-text) !important;
+
+      &.active {
+        background-color: var(--theme-text) !important;
+      }
+    }
+  }
+
+  app-form-mail {
+    .main,
+    .formField label {
+      color: var(--theme-text) !important;
+    }
+
+    .headerLine {
+      background-color: var(--theme-purple) !important;
+    }
+
+    .formField {
+      input,
+      textarea {
+        color: var(--theme-text) !important;
+        background-color: var(--theme-input) !important;
+        border-color: var(--theme-purple) !important;
+
+        &::placeholder {
+          color: var(--theme-muted) !important;
+        }
+
+        &:focus,
+        &.ng-valid.ng-touched {
+          border-color: var(--theme-accent) !important;
+        }
+
+        &.ng-invalid.ng-touched {
+          border-color: var(--theme-error) !important;
+        }
+      }
+
+      .characterCounter {
+        color: var(--theme-muted) !important;
+      }
+    }
+
+    .error {
+      color: var(--theme-error) !important;
+    }
+
+    .btnFunction {
+      background-color: var(--theme-accent) !important;
+      color: var(--theme-button-text) !important;
+
+      &:hover:not(:disabled) {
+        background-color: var(--theme-purple) !important;
+      }
+
+      &.active {
+        background-color: var(--theme-error) !important;
+      }
+    }
+  }
+
+  .privacy-link {
+    color: var(--theme-purple) !important;
+  }
+
+  app-privacy-dialog .privacy {
+    color: var(--theme-text) !important;
+
+    a {
+      color: #2857a4 !important;
+
+      &:hover {
+        color: var(--theme-purple) !important;
+      }
+
+      &:focus-visible {
+        outline-color: #2857a4 !important;
+      }
+    }
+
+    code {
+      background-color: var(--theme-surface) !important;
+    }
+
+    footer {
+      border-top-color: var(--theme-border) !important;
+    }
+  }
+
+  app-footer {
+    .footerContentLeft p,
+    .footerContentMiddle,
+    .footerContentRight {
+      color: var(--theme-text) !important;
+    }
+
+    footer {
+      border-top-color: var(--theme-accent) !important;
+    }
+  }
+
+  // Nur weiße, einfarbige Icons abdunkeln. Fotos, Screenshots und Logo
+  // bleiben in beiden Modi unverändert.
+  img[src='icons/notSpecific/github.svg'],
+  img[src^='icons/notSpecific/arrow/'],
+  img[src^='icons/specific/mySkills/'] {
+    filter: brightness(0);
+  }
+}

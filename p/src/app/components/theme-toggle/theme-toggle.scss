@@ -1,0 +1,35 @@
+:host {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.themeToggle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid var(--theme-accent, #70e61c);
+  border-radius: 10px;
+  background-color: var(--theme-background, #141d2f);
+  color: var(--theme-text, #ffffff);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  svg {
+    display: block;
+    width: 19px;
+    height: 19px;
+  }
+
+  &:hover {
+    background-color: var(--theme-accent, #70e61c);
+    color: var(--theme-button-text, #141d2f);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--theme-accent, #70e61c);
+    outline-offset: 3px;
+  }
+}

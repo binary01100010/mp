@@ -104,3 +104,23 @@
     }
   }
 }
+
+:host {
+  display: block;
+  width: 100%;
+}
+
+.privacy .backLink {
+  align-self: flex-start;
+  color: var(--theme-purple, #b68bff);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--theme-accent, #70e61c);
+    outline-offset: 3px;
+  }
+}

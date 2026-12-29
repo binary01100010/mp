@@ -1,0 +1,53 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.legalNotice {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px;
+  color: var(--theme-text, #ffffff);
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+
+  h1 {
+    font-size: clamp(28px, 5vw, 36px);
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: clamp(20px, 3vw, 24px);
+    margin-bottom: 12px;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  .backLink {
+    align-self: flex-start;
+    color: var(--theme-purple, #b68bff);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--theme-accent, #70e61c);
+      outline-offset: 3px;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .legalNotice {
+    padding: 20px;
+  }
+}

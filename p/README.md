@@ -57,3 +57,29 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Navigation im Portfolio
+
+Die Startseite wird von `Home` gerendert. `App` enthält den gemeinsamen Header,
+das Hamburger-Menü und den Router-Outlet.
+
+| URL | Komponente |
+| --- | --- |
+| `/` | Home |
+| `/impressum` | LegalNotice |
+| `/datenschutz` | PrivacyDialog |
+
+Die Links im Footer verwenden `routerLink`. Der Zurück-Link in den rechtlichen
+Seiten nutzt `routerLink="/"` und `fragment="footer"`. Beim Kontaktformular
+verweist der Link auf `/datenschutz?from=contact`, damit die Rückkehr zum
+Abschnitt `mailRequest` führt. Das Router-Scrolling ist in `app.config.ts`
+konfiguriert.
+
+Die Platzhalter im Impressum sind vor der Veröffentlichung durch die eigenen
+Angaben zu ersetzen. Der bestehende Datenschutztext bleibt unverändert.
+
+Der Standard-Basispfad in `index.html` ist `/`. Die Datei `public/.htaccess`
+enthält einen SPA-Fallback für Apache-Hosting, damit direkte Aufrufe und
+Neuladen der Routen funktionieren. Bei einer Bereitstellung in einem
+Unterordner müssen der Basispfad und gegebenenfalls die absoluten API- und
+Übersetzungspfade an den Hosting-Pfad angepasst werden.

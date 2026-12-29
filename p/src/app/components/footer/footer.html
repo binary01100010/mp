@@ -1,21 +1,28 @@
-<footer>
+<footer id="footer">
   <div class="footerContent">
     <div class="footerContentLeft">
       <img src="logo/logo.svg" alt="logo" />
       @if (!hm.legalNotice()) {
-        <p>Legal Notice</p>
+        <ng-container [ngTemplateOutlet]="legalLinks" />
       }
     </div>
     <div class="footerContentMiddle">
       <p>© G 2027</p>
     </div>
     <div class="footerContentRight">
-      <a href="https://github.com/binary01100010" target="_blank">
+      <a href="https://github.com/binary01100010" target="_blank" rel="noopener noreferrer">
         <img src="icons/notSpecific/github.svg" alt="gitHub Link of creator" />
       </a>
       @if (hm.legalNotice()) {
-        <p>Legal Notice</p>
+        <ng-container [ngTemplateOutlet]="legalLinks" />
       }
     </div>
   </div>
 </footer>
+
+<ng-template #legalLinks>
+  <nav class="footerLegalLinks" [attr.aria-label]="'LEGAL_LINKS' | translate">
+    <a routerLink="/impressum">{{ 'LEGAL_NOTICE' | translate }}</a>
+    <a routerLink="/datenschutz">{{ 'PRIVACY_POLICY' | translate }}</a>
+  </nav>
+</ng-template>
