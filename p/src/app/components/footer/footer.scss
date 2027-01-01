@@ -14,6 +14,15 @@ footer {
       @include dFjCaSfC;
       width: 100%;
       gap: 15px;
+      .footerLogo {
+        display: flex;
+        cursor: pointer;
+
+        &:focus-visible {
+          outline: 2px solid $lightGreen;
+          outline-offset: 3px;
+        }
+      }
       img {
         width: 30px;
         height: auto;

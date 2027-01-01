@@ -1,12 +1,13 @@
 <nav class="header">
-  <div class="headerLeft">
-    <img src="logo/logo.svg" alt="logo of website" />
-  </div>
+  <a class="headerLeft" routerLink="/" (click)="closeMenu()">
+    <img src="logo/logo.svg" [alt]="'HOME' | translate" />
+  </a>
   <div class="headerRight">
     <div class="headerRightA">
       <a routerLink="/" fragment="aboutMe">{{ 'ABOUT_ME' | translate }}</a>
       <a routerLink="/" fragment="mySkills">{{ 'SKILLS' | translate }}</a>
       <a routerLink="/" fragment="portfolio">{{ 'PORTFOLIO' | translate }}</a>
+      <a routerLink="/playground">{{ 'PLAYGROUND' | translate }}</a>
     </div>
     <div class="headerRightLanguage">
       <button

@@ -1,7 +1,13 @@
 {
+  "HOME": "Startseite",
   "ABOUT_ME": "Über mich",
   "SKILLS": "Fähigkeiten",
   "PORTFOLIO": "Portfolio",
+  "PLAYGROUND": "Playground",
+  "BACK_TO_HOME": "Zurück zur Startseite",
+  "BACK_TO_PLAYGROUND": "Zurück zum Playground",
+  "PLAYGROUND_ELEMENT_ONE": "Element 1",
+  "PLAYGROUND_ELEMENT_TWO": "Element 2",
   "EN": "EN",
   "DE": "DE",
   "CONTACT": "Kontakt",

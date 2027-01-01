@@ -1,0 +1,18 @@
+<main class="playgroundPage" aria-labelledby="playgroundTitle">
+  <a class="backLink" routerLink="/">
+    <span aria-hidden="true">←</span> {{ 'BACK_TO_HOME' | translate }}
+  </a>
+
+  <h1 id="playgroundTitle">{{ 'PLAYGROUND' | translate }}</h1>
+
+  <div class="playgroundElements">
+    <a class="playgroundElement" routerLink="/playground/element-1">
+      <h2>{{ 'PLAYGROUND_ELEMENT_ONE' | translate }}</h2>
+      <span class="elementArrow" aria-hidden="true">→</span>
+    </a>
+    <a class="playgroundElement" routerLink="/playground/element-2">
+      <h2>{{ 'PLAYGROUND_ELEMENT_TWO' | translate }}</h2>
+      <span class="elementArrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</main>

@@ -23,7 +23,7 @@
           </h3>
           <p>{{ 'MS_TEXT_TWO' | translate }}</p>
         </div>
-        <button>
+        <button type="button" routerLink="/" fragment="mailRequest">
           <p>{{ 'LETS_TALK' | translate }}</p>
         </button>
       </div>
@@ -45,7 +45,7 @@
         }
       </div>
       @if (!hm.mSresponsiv()) {
-        <button>{{ 'LETS_TALK' | translate }}</button>
+        <button type="button" routerLink="/" fragment="mailRequest">{{ 'LETS_TALK' | translate }}</button>
       }
     </div>
   </div>

@@ -1,7 +1,9 @@
 <footer id="footer">
   <div class="footerContent">
     <div class="footerContentLeft">
-      <img src="logo/logo.svg" alt="logo" />
+      <a class="footerLogo" routerLink="/">
+        <img src="logo/logo.svg" [alt]="'HOME' | translate" />
+      </a>
       @if (!hm.legalNotice()) {
         <ng-container [ngTemplateOutlet]="legalLinks" />
       }

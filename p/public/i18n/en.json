@@ -1,7 +1,13 @@
 {
+  "HOME": "Home",
   "ABOUT_ME": "About me",
   "SKILLS": "Skills",
   "PORTFOLIO": "Portfolio",
+  "PLAYGROUND": "Playground",
+  "BACK_TO_HOME": "Back to home",
+  "BACK_TO_PLAYGROUND": "Back to Playground",
+  "PLAYGROUND_ELEMENT_ONE": "Element 1",
+  "PLAYGROUND_ELEMENT_TWO": "Element 2",
   "EN": "EN",
   "DE": "DE",
   "CONTACT": "Contact",

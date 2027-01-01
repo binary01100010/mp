@@ -22,4 +22,9 @@ describe('HmActive', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('links Playground to its own route', () => {
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.querySelector('a[href="/playground"]')).toBeTruthy();
+  });
 });

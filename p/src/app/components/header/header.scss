@@ -8,6 +8,13 @@ nav {
   width: 100%;
   .headerLeft {
     display: flex;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid $lightGreen;
+      outline-offset: 3px;
+    }
+
     img {
       width: 30px;
       height: auto;
@@ -127,9 +134,10 @@ nav {
   }
 }
 
-// Platz für den zusätzlichen Theme-Schalter auf schmalen Desktop-Displays.
+// Platz für die Navigation und den Theme-Schalter auf schmalen Desktop-Displays.
 @media (min-width: 796px) and (max-width: 1050px) {
   nav {
+    padding-inline: clamp(75px, 9.5vw, #{$pOm});
     .headerRight {
       gap: 30px;
     }

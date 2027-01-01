@@ -26,6 +26,7 @@ describe('Footer', () => {
   it('should link to the two legal routes and expose the footer anchor', () => {
     const element = fixture.nativeElement as HTMLElement;
     expect(element.querySelector('#footer')).toBeTruthy();
+    expect(element.querySelector('.footerLogo[href="/"]')).toBeTruthy();
     expect(element.querySelector('a[href="/impressum"]')).toBeTruthy();
     expect(element.querySelector('a[href="/datenschutz"]')).toBeTruthy();
   });

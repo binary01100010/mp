@@ -1,0 +1,84 @@
+@use '../../styles/index' as *;
+
+:host {
+  display: block;
+  width: 100%;
+}
+
+.playgroundPage {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 40px);
+  color: var(--theme-text, #{$white});
+
+  h1 {
+    font-size: clamp(28px, 5vw, 36px);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+}
+
+.backLink {
+  align-self: flex-start;
+  color: var(--theme-purple, #b68bff);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.playgroundElements {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.playgroundElement {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 160px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--theme-border, #{$grey});
+  border-radius: 12px;
+  background-color: var(--theme-surface, #{$blue});
+  color: var(--theme-text, #{$white});
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+
+  h2 {
+    font-size: clamp(20px, 3vw, 26px);
+  }
+
+  .elementArrow {
+    color: var(--theme-accent, #{$lightGreen});
+    font-size: 30px;
+  }
+
+  &:hover {
+    border-color: var(--theme-accent, #{$lightGreen});
+  }
+}
+
+.backLink:focus-visible,
+.playgroundElement:focus-visible {
+  outline: 2px solid var(--theme-accent, #{$lightGreen});
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .playgroundElements {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .playgroundElement {
+    min-height: 120px;
+  }
+}
