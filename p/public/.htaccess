@@ -1,9 +1,69 @@
-# Angular: direkte Aufrufe der App-Routen auch nach dem Neuladen ermöglichen.
-<IfModule mod_rewrite.c>
-  RewriteEngine On
+# Client (Browser) → HTTP-Anfrage → Apache-Webserver → .htaccess-Regeln prüfen → HTTP-Antwort → Client
 
-  # Vorhandene Dateien, Bilder und PHP-Endpunkte unverändert ausliefern.
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^[^.]*$ index.html [L]
+# Es ist Apache-Konfigurationscode, der nach dem Prinzip „Wenn diese Bedingungen erfüllt sind, dann führe diese Aktion aus“ funktioniert.
+
+# Lima-City verwendet Apache als Webserver.
+
+# Die .htaccess-Datei dient zur Konfiguration des Apache-Webservers.
+
+#
+
+# Bei F5 oder einem direkten URL-Aufruf sendet der Browser
+
+# eine neue HTTP-Anfrage an den Apache-Webserver.
+
+#
+
+# Da Angular-Routen keine echten Dateien oder Ordner sind,
+
+# würde Apache ohne diese Konfiguration einen 404-Fehler zurückgeben.
+
+#
+
+# Deshalb liefert Apache stattdessen die index.html aus,
+
+# damit der Angular Router die passende Komponente anzeigen kann.
+
+# Prüfen, ob das Apache-Modul mod_rewrite verfügbar ist.
+
+# IfModule kommt von Apache
+
+# mod_rewrite.c bezeichnet ein Erweiterungsmodul des Apache-Webservers, das für die Umschreibung von URLs zuständig ist. in C Programmiersprache
+
+# - IfModule mod_rewrite.c → Prüft, ob das Modul mod_rewrite geladen ist. RewriteEngine On → Aktiviert die URL-Umschreibungsfunktion.
+
+<IfModule mod_rewrite.c>
+
+# URL-Umschreibung aktivieren.
+
+RewriteEngine OnOn
+
+# Prüfen, ob die angeforderte Datei nicht existiert.
+
+# RewriteCond ist vergleichbar mit einer if-Abfrage in JavaScript.
+
+# !-f Ist keine existierende reguläre Datei
+
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Prüfen, ob der angeforderte Ordner nicht existiert.
+
+# !-d Ist kein existierender Ordner
+
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Anfragen ohne Punkt intern an die index.html weiterleiten.
+
+# Vorhandene Dateien, Bilder und PHP-Endpunkte bleiben unverändert.
+
+# [L] beendet die Verarbeitung weiterer Rewrite-Regeln
+
+# im aktuellen Durchlauf.
+
+# Wenn der Pfad keinen Punkt enthält und die vorherigen RewriteCond-Bedingungen erfüllt sind, schreibe die Anfrage auf index.html um.
+
+# [L] ist am ehesten mit break in JavaScript vergleichbar.
+
+RewriteRule ^[^.]*$ index.html [L]
+
 </IfModule>
